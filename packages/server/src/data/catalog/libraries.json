@@ -1,0 +1,1376 @@
+{
+  "version": 1,
+  "libraries": [
+    {
+      "id": "zentralbibliothek",
+      "name": "Zentralbibliothek (Ausleih- und Ausstellungshalle)",
+      "category": "central",
+      "address": "Geschwister-Scholl-Platz 1, 80539 München",
+      "coordinates": {
+        "latitude": 48.15067,
+        "longitude": 11.58054
+      },
+      "rawHoursText": "Montag – Freitag 6:30 – 22 Uhr, Samstag 8 – 22 Uhr, Sonntag 8 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "06:30",
+          "end": "22:00"
+        },
+        {
+          "day": "tue",
+          "start": "06:30",
+          "end": "22:00"
+        },
+        {
+          "day": "wed",
+          "start": "06:30",
+          "end": "22:00"
+        },
+        {
+          "day": "thu",
+          "start": "06:30",
+          "end": "22:00"
+        },
+        {
+          "day": "fri",
+          "start": "06:30",
+          "end": "22:00"
+        },
+        {
+          "day": "sat",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sun",
+          "start": "08:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": "Zugang am Wochenende über das Hauptgebäude, Geschwister-Scholl-Platz.",
+      "noteEn": "Weekend access via the Main Building, Geschwister-Scholl-Platz.",
+      "phone": "+49 89 2180-2144",
+      "subjectAreas": [
+        "Fächerübergreifend",
+        "Zentrales Lehrbuchmagazin",
+        "Historische Bestände"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Schließfächer",
+        "Ausleihtheke",
+        "Barrierefrei"
+      ],
+      "areas": [
+        {
+          "name": "UB.info",
+          "hours": "Montag – Freitag 9 – 18 Uhr"
+        },
+        {
+          "name": "Ausleihbereich",
+          "hours": "Montag – Freitag 9 – 20 Uhr"
+        },
+        {
+          "name": "Lesesaal Historische Sammlungen",
+          "hours": "Montag – Freitag 10 – 17 Uhr"
+        }
+      ]
+    },
+    {
+      "id": "fb-historicum",
+      "name": "Fachbibliothek Historicum",
+      "category": "subject",
+      "address": "Schellingstr. 12, 80799 München",
+      "coordinates": {
+        "latitude": 48.14954,
+        "longitude": 11.57861
+      },
+      "rawHoursText": "Montag – Freitag 8 – 22 Uhr, Samstag – Sonntag 10 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "tue",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "wed",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "thu",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "fri",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sun",
+          "start": "10:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-5586",
+      "subjectAreas": [
+        "Geschichte",
+        "Kunstgeschichte",
+        "Archäologie",
+        "Byzantinistik"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Schließfächer",
+        "Gruppenarbeitsräume"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-philologicum",
+      "name": "Fachbibliothek Philologicum",
+      "category": "subject",
+      "address": "Ludwigstr. 25, 80539 München",
+      "coordinates": {
+        "latitude": 48.148736,
+        "longitude": 11.580014
+      },
+      "rawHoursText": "Montag – Freitag 8 – 22 Uhr, Samstag – Sonntag 10 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "tue",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "wed",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "thu",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "fri",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sun",
+          "start": "10:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-1858",
+      "subjectAreas": [
+        "Germanistik",
+        "Anglistik",
+        "Romanistik",
+        "Slavistik",
+        "Linguistik",
+        "Komparatistik"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Gruppenräume",
+        "Carrels",
+        "Barrierefrei"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-rechtswissenschaft",
+      "name": "Fachbibliothek Rechtswissenschaft",
+      "category": "subject",
+      "address": "Professor-Huber-Platz 2, 80539 München",
+      "coordinates": {
+        "latitude": 48.15083,
+        "longitude": 11.58205
+      },
+      "rawHoursText": "Montag – Freitag 8 – 22 Uhr, Samstag – Sonntag 9 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "tue",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "wed",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "thu",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "fri",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sat",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sun",
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-2743",
+      "subjectAreas": [
+        "Rechtswissenschaft",
+        "Zivilrecht",
+        "Strafrecht",
+        "Öffentliches Recht"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Schließfächer",
+        "Juristische Datenbanken"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-theologie-philosophie",
+      "name": "Fachbibliothek Theologie und Philosophie",
+      "category": "subject",
+      "address": "Geschwister-Scholl-Platz 1, 80539 München",
+      "coordinates": {
+        "latitude": 48.15067,
+        "longitude": 11.58054
+      },
+      "rawHoursText": "Montag – Freitag 8 – 22 Uhr, Samstag 10 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "tue",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "wed",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "thu",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "fri",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-3486",
+      "subjectAreas": [
+        "Philosophie",
+        "Katholische Theologie",
+        "Evangelische Theologie",
+        "Religionswissenschaft"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Schließfächer"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-wirtschaft-statistik",
+      "name": "Fachbibliothek Wirtschaftswissenschaften und Statistik",
+      "category": "subject",
+      "address": "Ludwigstr. 28, 80539 München",
+      "coordinates": {
+        "latitude": 48.15165,
+        "longitude": 11.58237
+      },
+      "rawHoursText": "Montag – Freitag 8 – 22 Uhr, Samstag – Sonntag 10 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "tue",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "wed",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "thu",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "fri",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sun",
+          "start": "10:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-2601",
+      "subjectAreas": [
+        "Betriebswirtschaft",
+        "Volkswirtschaft",
+        "Statistik",
+        "Wirtschaftsgeschichte"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Schließfächer",
+        "Bloomberg-Terminals"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-englischer-garten",
+      "name": "Fachbibliothek Englischer Garten",
+      "category": "subject",
+      "address": "Oettingenstr. 67, 80538 München",
+      "coordinates": {
+        "latitude": 48.15043,
+        "longitude": 11.59508
+      },
+      "rawHoursText": "Montag – Freitag 9 – 20 Uhr, Samstag 10 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "tue",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "wed",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "thu",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "fri",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/weitere-innenstadtstandorte/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-9753",
+      "subjectAreas": [
+        "Informatik",
+        "Politikwissenschaft",
+        "Ethnologie",
+        "Japanologie",
+        "Sinologie"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Gruppenräume",
+        "Schließfächer"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-geowissenschaften",
+      "name": "Fachbibliothek Geowissenschaften",
+      "category": "subject",
+      "address": "Luisenstr. 37, 80333 München",
+      "coordinates": {
+        "latitude": 48.14734,
+        "longitude": 11.5648
+      },
+      "rawHoursText": "Montag – Freitag 9 – 20 Uhr, Samstag 10 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "tue",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "wed",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "thu",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "fri",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/weitere-innenstadtstandorte/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-6522",
+      "subjectAreas": [
+        "Geographie",
+        "Geologie",
+        "Mineralogie",
+        "Paläontologie",
+        "Geophysik"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Kartensammlung"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-mathematik-physik",
+      "name": "Fachbibliothek Mathematik und Physik",
+      "category": "subject",
+      "address": "Theresienstr. 37, 80333 München",
+      "coordinates": {
+        "latitude": 48.148272,
+        "longitude": 11.572936
+      },
+      "rawHoursText": "Montag – Freitag 8 – 20 Uhr, Samstag 10 – 18 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "tue",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "wed",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "thu",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "fri",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "18:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/weitere-innenstadtstandorte/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-4526",
+      "subjectAreas": [
+        "Mathematik",
+        "Physik",
+        "Meteorologie",
+        "Astronomie"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Schließfächer",
+        "Gruppenarbeitsplätze"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-psychologie-paedagogik",
+      "name": "Fachbibliothek Psychologie, Pädagogik und Soziologie",
+      "category": "subject",
+      "address": "Leopoldstr. 13, Haus 2, 80802 München",
+      "coordinates": {
+        "latitude": 48.15575,
+        "longitude": 11.58302
+      },
+      "rawHoursText": "Montag – Freitag 8 – 20 Uhr, Samstag 10 – 18 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "tue",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "wed",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "thu",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "fri",
+          "start": "08:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "18:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/weitere-innenstadtstandorte/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-5292",
+      "subjectAreas": [
+        "Psychologie",
+        "Pädagogik",
+        "Soziologie",
+        "Schulpädagogik"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Testothek",
+        "Gruppenräume"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-chemie-pharmazie",
+      "name": "Fachbibliothek Chemie und Pharmazie",
+      "category": "subject",
+      "address": "Butenandtstr. 5–13, Haus F, 81377 München",
+      "coordinates": {
+        "latitude": 48.11363,
+        "longitude": 11.46503
+      },
+      "rawHoursText": "Montag – Freitag 9 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "tue",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "wed",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "thu",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "fri",
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-grosshadern-martinsried/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-77030",
+      "subjectAreas": [
+        "Chemie",
+        "Biochemie",
+        "Pharmazie"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Schließfächer"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-biologie",
+      "name": "Fachbibliothek Biologie und Biomedizin",
+      "category": "subject",
+      "address": "Großhaderner Str. 4, 82152 Planegg",
+      "coordinates": {
+        "latitude": 48.10926,
+        "longitude": 11.45949
+      },
+      "rawHoursText": "Montag – Freitag 9 – 19 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "09:00",
+          "end": "19:00"
+        },
+        {
+          "day": "tue",
+          "start": "09:00",
+          "end": "19:00"
+        },
+        {
+          "day": "wed",
+          "start": "09:00",
+          "end": "19:00"
+        },
+        {
+          "day": "thu",
+          "start": "09:00",
+          "end": "19:00"
+        },
+        {
+          "day": "fri",
+          "start": "09:00",
+          "end": "19:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-grosshadern-martinsried/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-74100",
+      "subjectAreas": [
+        "Biologie",
+        "Genetik",
+        "Botanik",
+        "Zoologie",
+        "Neurowissenschaften"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Gruppenarbeitsplätze"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-medizin",
+      "name": "Fachbibliothek Medizinische Lesehalle",
+      "category": "subject",
+      "address": "Beethovenplatz 1, 80336 München",
+      "coordinates": {
+        "latitude": 48.13345,
+        "longitude": 11.55812
+      },
+      "rawHoursText": "Montag – Freitag 8 – 22 Uhr, Samstag – Sonntag 10 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "tue",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "wed",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "thu",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "fri",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sun",
+          "start": "10:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/weitere-innenstadtstandorte/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-73921",
+      "subjectAreas": [
+        "Humanmedizin",
+        "Zahnmedizin",
+        "Public Health",
+        "Pflegewissenschaft"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Schließfächer",
+        "Gruppenräume"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-tiermedizin",
+      "name": "Fachbibliothek Tiermedizin",
+      "category": "subject",
+      "address": "Königinstr. 10b, 80539 München",
+      "coordinates": {
+        "latitude": 48.152088,
+        "longitude": 11.585759
+      },
+      "rawHoursText": "Montag – Freitag 10 – 16 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "day": "tue",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "day": "wed",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "day": "thu",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "day": "fri",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/weitere-innenstadtstandorte/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-2671",
+      "subjectAreas": [
+        "Tiermedizin",
+        "Veterinäranatomie",
+        "Tierernährung"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Buchscanner",
+        "Schließfächer"
+      ],
+      "areas": []
+    },
+    {
+      "id": "lz-gsp",
+      "name": "Lernzentrum Geschwister-Scholl-Platz",
+      "category": "study_center",
+      "address": "Geschwister-Scholl-Platz 1, 80539 München",
+      "coordinates": {
+        "latitude": 48.15067,
+        "longitude": 11.58054
+      },
+      "rawHoursText": "Montag – Freitag 6:30 – 24 Uhr, Samstag 8 – 22 Uhr, Sonntag 8 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "tue",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "wed",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "thu",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "fri",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "sat",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sun",
+          "start": "08:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-2427",
+      "subjectAreas": [
+        "Lernplätze",
+        "Gruppenarbeit"
+      ],
+      "facilities": [
+        "Eduroam",
+        "Steckdosen",
+        "Späte Öffnungszeiten"
+      ],
+      "areas": []
+    },
+    {
+      "id": "lz-georgianum",
+      "name": "Lernzentrum Georgianum",
+      "category": "study_center",
+      "address": "Professor-Huber-Platz 1, 80539 München",
+      "coordinates": {
+        "latitude": 48.150013,
+        "longitude": 11.581987
+      },
+      "rawHoursText": "Montag – Samstag 8 – 22 Uhr, Sonntag 8 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "tue",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "wed",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "thu",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "fri",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sat",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sun",
+          "start": "08:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": "Zugang nur mit gültiger LMUcard möglich.",
+      "noteEn": "Access requires a valid LMUcard.",
+      "phone": "+49 89 2180-2427",
+      "subjectAreas": [
+        "Einzellernplätze",
+        "Ruhebereich"
+      ],
+      "facilities": [
+        "Eduroam",
+        "LMUcard-Zugang",
+        "Steckdosen"
+      ],
+      "areas": []
+    },
+    {
+      "id": "lz-unilounge",
+      "name": "Lernzentrum UniLounge",
+      "category": "study_center",
+      "address": "Geschwister-Scholl-Platz 1, 80539 München",
+      "coordinates": {
+        "latitude": 48.15067,
+        "longitude": 11.58054
+      },
+      "rawHoursText": "Montag – Freitag 6:30 – 24 Uhr, Samstag 8 – 22 Uhr, Sonntag 8 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "tue",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "wed",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "thu",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "fri",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "sat",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sun",
+          "start": "08:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": "Zugang nur mit gültiger LMUcard möglich.",
+      "noteEn": "Access requires a valid LMUcard.",
+      "phone": "+49 89 2180-2427",
+      "subjectAreas": [
+        "Gruppenarbeit",
+        "Lernlounge"
+      ],
+      "facilities": [
+        "Eduroam",
+        "LMUcard-Zugang",
+        "Gruppentische"
+      ],
+      "areas": []
+    },
+    {
+      "id": "fb-kunstgeschichte",
+      "name": "Fachbibliothek Kunstwissenschaften, Abteilung Kunstgeschichte und Theaterwissenschaft",
+      "category": "subject",
+      "address": "Zentnerstr. 31, 80798 München",
+      "coordinates": {
+        "latitude": 48.15824,
+        "longitude": 11.56423
+      },
+      "rawHoursText": "Montag – Freitag 9 – 20 Uhr, Samstag 10 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "tue",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "wed",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "thu",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "fri",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "sat",
+          "start": "10:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/weitere-innenstadtstandorte/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-5312",
+      "subjectAreas": [],
+      "facilities": [],
+      "areas": []
+    },
+    {
+      "id": "lz-leo13",
+      "name": "Lernzentrum Leo 13",
+      "category": "study_center",
+      "address": "Leopoldstr. 13, Haus 1, 80802 München",
+      "coordinates": {
+        "latitude": 48.15575,
+        "longitude": 11.58302
+      },
+      "rawHoursText": "Montag – Freitag 9 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "tue",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "wed",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "thu",
+          "start": "09:00",
+          "end": "20:00"
+        },
+        {
+          "day": "fri",
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/weitere-innenstadtstandorte/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 2180-9489",
+      "subjectAreas": [],
+      "facilities": [],
+      "areas": []
+    },
+    {
+      "id": "lz-biologie",
+      "name": "Lernzentrum Biologie und Biomedizin",
+      "category": "study_center",
+      "address": "Großhaderner Str. 9, 82152 Planegg",
+      "coordinates": {
+        "latitude": 48.111007,
+        "longitude": 11.459759
+      },
+      "rawHoursText": "Montag – Freitag 7 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": "tue",
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": "wed",
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": "thu",
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": "fri",
+          "start": "07:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-grosshadern-martinsried/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": null,
+      "subjectAreas": [],
+      "facilities": [],
+      "areas": []
+    },
+    {
+      "id": "wb-klinikum-grosshadern",
+      "name": "Wissenschaftliche Bibliothek Klinikum Großhadern",
+      "category": "subject",
+      "address": "Marchioninistr. 15, 81377 München",
+      "coordinates": {
+        "latitude": 48.110706,
+        "longitude": 11.469362
+      },
+      "rawHoursText": "Montag – Donnerstag 9 – 16 Uhr, Freitag 9 – 13 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "day": "tue",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "day": "wed",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "day": "thu",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "day": "fri",
+          "start": "09:00",
+          "end": "13:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-grosshadern-martinsried/",
+      "reservationUrl": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "note": null,
+      "noteEn": null,
+      "phone": "+49 89 4400-74587",
+      "subjectAreas": [],
+      "facilities": [],
+      "areas": []
+    },
+    {
+      "id": "pc-raum-1",
+      "name": "PC-Raum 1",
+      "category": "study_center",
+      "address": "Geschwister-Scholl-Platz 1, 80539 München",
+      "coordinates": {
+        "latitude": 48.15067,
+        "longitude": 11.58054
+      },
+      "rawHoursText": "Montag – Freitag 6:30 – 24 Uhr, Samstag 8 – 22 Uhr, Sonntag 8 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "tue",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "wed",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "thu",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "fri",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "sat",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sun",
+          "start": "08:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": null,
+      "note": null,
+      "noteEn": null,
+      "phone": null,
+      "subjectAreas": [],
+      "facilities": [],
+      "areas": []
+    },
+    {
+      "id": "pc-raum-2",
+      "name": "PC-Raum 2",
+      "category": "study_center",
+      "address": "Geschwister-Scholl-Platz 1, 80539 München",
+      "coordinates": {
+        "latitude": 48.15067,
+        "longitude": 11.58054
+      },
+      "rawHoursText": "Montag – Freitag 6:30 – 24 Uhr, Samstag 8 – 22 Uhr, Sonntag 8 – 20 Uhr",
+      "openingHours": [
+        {
+          "day": "mon",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "tue",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "wed",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "thu",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "fri",
+          "start": "06:30",
+          "end": "24:00"
+        },
+        {
+          "day": "sat",
+          "start": "08:00",
+          "end": "22:00"
+        },
+        {
+          "day": "sun",
+          "start": "08:00",
+          "end": "20:00"
+        }
+      ],
+      "websiteUrl": "https://www.ub.lmu.de/de/standorte/standorte-am-lmu-hauptgebaeude/",
+      "reservationUrl": null,
+      "note": null,
+      "noteEn": null,
+      "phone": null,
+      "subjectAreas": [],
+      "facilities": [],
+      "areas": []
+    }
+  ]
+}

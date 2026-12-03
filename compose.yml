@@ -1,0 +1,56 @@
+services:
+  wandelgang:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: wandelgang
+    restart: unless-stopped
+    ports:
+      - '127.0.0.1:${PORT:-3000}:3000'
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOST: 0.0.0.0
+      TRUST_PROXY: ${TRUST_PROXY:-1}
+      DATABASE_PATH: /app/data/wandelgang.db
+      WEB_DIST_DIR: /app/packages/web/dist
+      REFRESH_INTERVAL_MINUTES: ${REFRESH_INTERVAL_MINUTES:-360}
+      FETCH_ON_STARTUP: ${FETCH_ON_STARTUP:-true}
+      CATALOG_DIR: ${CATALOG_DIR:-}
+      SYNC_ADMIN_TOKEN: ${SYNC_ADMIN_TOKEN:-}
+      LLM_API_BASE_URL: ${LLM_API_BASE_URL:-https://chat-ai.academiccloud.de/v1}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-meta-llama-3.1-8b-instruct}
+      LLM_TIMEOUT_MS: ${LLM_TIMEOUT_MS:-600000}
+      LLM_BATCH_SIZE: ${LLM_BATCH_SIZE:-35}
+      IMPRINT_NAME: ${IMPRINT_NAME:-}
+      IMPRINT_CARE_OF: ${IMPRINT_CARE_OF:-}
+      IMPRINT_STREET: ${IMPRINT_STREET:-}
+      IMPRINT_CITY: ${IMPRINT_CITY:-}
+      IMPRINT_EMAIL: ${IMPRINT_EMAIL:-}
+    volumes:
+      - wandelgang_data:/app/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+    pids_limit: 128
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:3000/api/health').then((r) => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  wandelgang_data:

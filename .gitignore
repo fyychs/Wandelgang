@@ -1,0 +1,28 @@
+# Secrets (S20)
+.env
+.env.*
+!.env.example
+/secrets/
+
+# Runtime SQLite database (root-anchored so packages/*/src/data/ stays tracked)
+/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Build output and caches
+node_modules/
+dist/
+dist-server/
+/packages/*/dist/
+/packages/*/dist-server/
+coverage/
+playwright-report/
+test-results/
+reports/
+*.tsbuildinfo
+
+# Editors and systems
+.idea/
+.vscode/
+.DS_Store

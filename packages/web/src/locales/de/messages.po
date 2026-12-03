@@ -1,0 +1,1622 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-11-30 20:01+0100\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: de\n"
+
+#. placeholder {0}: overview.daysRemainingInSemester
+#. placeholder {0}: semesterOverview.daysRemainingInSemester
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "{0, plural, one {# day remaining} other {# days remaining}}"
+msgstr "{0, plural, one {# Tag verbleibend} other {# Tage verbleibend}}"
+
+#. placeholder {0}: building.roomCount
+#: packages/web/src/features/rooms/BuildingList.tsx
+msgid "{0, plural, one {# room} other {# rooms}}"
+msgstr "{0, plural, one {# Raum} other {# Räume}}"
+
+#. placeholder {0}: course.availableSpots
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "{0, plural, one {# spot free} other {# spots free}}"
+msgstr "{0, plural, one {# Platz frei} other {# Plätze frei}}"
+
+#. placeholder {0}: entry.ects
+#. placeholder {0}: group.earnedEcts
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "{0} ECTS"
+msgstr "{0} ECTS"
+
+#. placeholder {0}: overview.progressPercent
+#. placeholder {0}: semesterOverview.progressPercent
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "{0}% completed"
+msgstr "{0} % abgeschlossen"
+
+#. placeholder {0}: summary.progressPercent
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "{0}% of target ECTS"
+msgstr "{0} % des ECTS-Ziels"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "{totalLearningCount, plural, one {{openLearningCount} of # learning center open} other {{openLearningCount} of # learning centers open}}"
+msgstr "{totalLearningCount, plural, one {{openLearningCount} von # Lernzentrum geöffnet} other {{openLearningCount} von # Lernzentren geöffnet}}"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "{totalLibraryCount, plural, one {{openLibraryCount} of # library open} other {{openLibraryCount} of # libraries open}}"
+msgstr "{totalLibraryCount, plural, one {{openLibraryCount} von # Bibliothek geöffnet} other {{openLibraryCount} von # Bibliotheken geöffnet}}"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Add completed modules to calculate your ECTS progress and weighted average."
+msgstr "Trage abgeschlossene Module ein, um deinen ECTS-Fortschritt und gewichteten Durchschnitt zu berechnen."
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Add module"
+msgstr "Modul hinzufügen"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Add schedule item"
+msgstr "Eintrag hinzufügen"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Add to schedule"
+msgstr "Zum Stundenplan hinzufügen"
+
+#: packages/web/src/features/mensa/DishRow.tsx
+msgid "Additives"
+msgstr "Zusatzstoffe"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Alcohol"
+msgstr "Alkohol"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+#: packages/web/src/features/campus/ClubsPanel.tsx
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "All"
+msgstr "Alle"
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "All buildings"
+msgstr "Alle Gebäude"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "All cinemas"
+msgstr "Alle Kinos"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "All dishes"
+msgstr "Alle Gerichte"
+
+#: packages/web/src/features/mensa/DishRow.tsx
+msgid "Allergens"
+msgstr "Allergene"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Almonds"
+msgstr "Mandeln"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Animal rennet in cheese"
+msgstr "Tierisches Lab im Käse"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Antioxidant"
+msgstr "Antioxidationsmittel"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "App theme"
+msgstr "Erscheinungsbild"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Appearance"
+msgstr "Darstellung"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Applied automatically in Home previews and Mensa menus."
+msgstr "Wird automatisch in der Start-Ansicht und in den Mensa-Speiseplänen angewendet."
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Available"
+msgstr "Verfügbar"
+
+#. placeholder {0}: gradeFmt.format(group.weightedAverage)
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Avg {0}"
+msgstr "Schnitt {0}"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Backup exported as JSON."
+msgstr "Backup als JSON exportiert."
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Barley"
+msgstr "Gerste"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Beef"
+msgstr "Rind"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Blackened"
+msgstr "Geschwärzt"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Book study seat"
+msgstr "Lernplatz buchen"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Bookable courses only"
+msgstr "Nur buchbare Kurse"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Booked out"
+msgstr "Ausgebucht"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Browsers can also delete the data of websites you do not use for seven days. Installing this app keeps your data."
+msgstr "Browser können auch Daten von Websites löschen, die du sieben Tage lang nicht nutzt. Wenn du diese App installierst, bleiben deine Daten erhalten."
+
+#: packages/web/src/features/timeline/StorageSafetyNotice.tsx
+msgid "Browsers can delete the data of websites you do not use for seven days. Installing this app keeps your data."
+msgstr "Browser können Daten von Websites löschen, die du sieben Tage lang nicht nutzt. Wenn du diese App installierst, bleiben deine Daten erhalten."
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Building details could not be loaded."
+msgstr "Gebäudedetails konnten nicht geladen werden."
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Building floors"
+msgstr "Stockwerke des Gebäudes"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Building index could not be loaded."
+msgstr "Gebäudeverzeichnis konnte nicht geladen werden."
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Buildings"
+msgstr "Gebäude"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Calculated and stored on this device only."
+msgstr "Wird nur auf diesem Gerät berechnet und gespeichert."
+
+#: packages/web/src/components/layout/AppShell.tsx
+#: packages/web/src/features/campus/CampusView.tsx
+msgid "Campus"
+msgstr "Campus"
+
+#: packages/web/src/App.tsx
+msgid "Campus · Wandelgang"
+msgstr "Campus · Wandelgang"
+
+#: packages/web/src/features/campus/CampusView.tsx
+msgid "Campus cinema"
+msgstr "Unikino"
+
+#: packages/web/src/features/campus/CampusView.tsx
+msgid "Campus feeds could not be loaded."
+msgstr "Campusdaten konnten nicht geladen werden."
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "Campus highlights"
+msgstr "Aktuelles am Campus"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Campus map"
+msgstr "Campuskarte"
+
+#: packages/web/src/features/campus/CampusView.tsx
+msgid "Campus sections"
+msgstr "Campus-Bereiche"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Canteens"
+msgstr "Mensen"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Cashews"
+msgstr "Cashewnüsse"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Celery"
+msgstr "Sellerie"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Central library"
+msgstr "Zentralbibliothek"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "Check regular opening hours and book study seats across UB LMU locations."
+msgstr "Reguläre Öffnungszeiten ansehen und Lernplätze in den UB-Standorten buchen."
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Check ZHS"
+msgstr "Bei ZHS prüfen"
+
+#: packages/web/src/features/mensa/DishRow.tsx
+msgid "Checking upcoming menus..."
+msgstr "Kommende Speisepläne werden geprüft..."
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Choose a date."
+msgstr "Wähle ein Datum."
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "City center"
+msgstr "Innenstadt"
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Clear filter"
+msgstr "Filter zurücksetzen"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Clear filters"
+msgstr "Filter zurücksetzen"
+
+#: packages/web/src/components/ui/Primitives.tsx
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Clear search"
+msgstr "Suche leeren"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Clears saved favorites, dining filters, theme settings, personal schedule, grades, and saved data on this device."
+msgstr "Löscht gespeicherte Favoriten, Essensfilter, Designeinstellungen, persönlichen Stundenplan, Noten und gespeicherte Daten auf diesem Gerät."
+
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/libraries/LibrariesView.tsx
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Closed"
+msgstr "Geschlossen"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Closing at {closes}"
+msgstr "Schließt um {closes}"
+
+#: packages/web/src/features/campus/CampusView.tsx
+msgid "Clubs"
+msgstr "Hochschulgruppen"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Cocoa fat glaze"
+msgstr "Kakaohaltige Fettglasur"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Colour"
+msgstr "Farbstoff"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Confirm reset"
+msgstr "Zurücksetzen bestätigen"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Crustaceans"
+msgstr "Krebstiere"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Culture"
+msgstr "Kultur"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Dark"
+msgstr "Dunkel"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Data and about"
+msgstr "Daten und Info"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Date"
+msgstr "Datum"
+
+#: packages/web/src/components/layout/AppShell.tsx
+msgid "Dates"
+msgstr "Termine"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Deadline"
+msgstr "Frist"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Debate"
+msgstr "Debatte"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Default dietary filter"
+msgstr "Standard-Ernährungsfilter"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Details"
+msgstr "Details"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Dietary preference"
+msgstr "Ernährungsfilter"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Dining and study"
+msgstr "Mensa und Studium"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Dishes"
+msgstr "Gerichte"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Dishes marked with any selected allergen are filtered out."
+msgstr "Gerichte mit ausgewählten Allergenen werden ausgeblendet."
+
+#: packages/web/src/components/layout/AppUpdateNotice.tsx
+msgid "Dismiss"
+msgstr "Schließen"
+
+#: packages/web/src/features/timeline/StorageSafetyNotice.tsx
+msgid "Dismiss storage notice"
+msgstr "Hinweis zum Speichern ausblenden"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Earned ECTS"
+msgstr "Erworbene ECTS"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "ECTS"
+msgstr "ECTS"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "ECTS credits must be between 0.5 and 60."
+msgstr "Die ECTS-Punkte müssen zwischen 0,5 und 60 liegen."
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "ECTS progress"
+msgstr "ECTS-Fortschritt"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "ECTS-weighted average"
+msgstr "ECTS-gewichteter Durchschnitt"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Eggs"
+msgstr "Eier"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Email"
+msgstr "E-Mail"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "End time"
+msgstr "Endzeit"
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "English Garden"
+msgstr "Englischer Garten"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Enter a course or event title."
+msgstr "Gib einen Kurs- oder Veranstaltungstitel ein."
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Enter a module title and semester."
+msgstr "Gib einen Modultitel und ein Semester ein."
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Espressobar"
+msgstr "Espressobar"
+
+#. placeholder {0}: club.foundingYear
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Est. {0}"
+msgstr "Gegr. {0}"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Exam"
+msgstr "Klausur"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "Explore campus"
+msgstr "Campus entdecken"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Export .ics"
+msgstr "Als .ics exportieren"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Export JSON"
+msgstr "JSON exportieren"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Favorite"
+msgstr "Favorit"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Favorites"
+msgstr "Favoriten"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Filter canteens"
+msgstr "Mensen filtern"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Filter cinema dates"
+msgstr "Kino-Termine filtern"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Filter cinema host"
+msgstr "Unikino filtern"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Filter dishes"
+msgstr "Gerichte filtern"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Filter libraries"
+msgstr "Bibliotheken filtern"
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Filter rooms on this floor"
+msgstr "Räume auf dieser Etage filtern"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Filter student benefits"
+msgstr "Vorteile für Studierende filtern"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Filter student clubs"
+msgstr "Hochschulgruppen filtern"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Find {roomTarget}"
+msgstr "{roomTarget} suchen"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Fish"
+msgstr "Fisch"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Flavor enhancer"
+msgstr "Geschmacksverstärker"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Floor plan"
+msgstr "Lageplan"
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Floors"
+msgstr "Stockwerke"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "For example Algorithms and Data Structures"
+msgstr "Zum Beispiel Algorithmen und Datenstrukturen"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "For example Linear Algebra II"
+msgstr "Zum Beispiel Lineare Algebra II"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "For example M 118"
+msgstr "Zum Beispiel M 118"
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "Freimann"
+msgstr "Freimann"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Friday"
+msgstr "Freitag"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "Full menu"
+msgstr "Ganzer Speiseplan"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Garlic"
+msgstr "Knoblauch"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Gelatine"
+msgstr "Gelatine"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Gluten"
+msgstr "Gluten"
+
+#: packages/web/src/features/home/LegalLinksNote.tsx
+#: packages/web/src/features/home/WelcomeNotice.tsx
+msgid "Got it"
+msgstr "Verstanden"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Grade (1.0 – 5.0)"
+msgstr "Note (1,0 – 5,0)"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Grade must be between 1.0 and 5.0."
+msgstr "Die Note muss zwischen 1,0 und 5,0 liegen."
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Grades"
+msgstr "Noten"
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "Großhadern / Martinsried"
+msgstr "Großhadern / Martinsried"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Guests"
+msgstr "Gäste"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Hazelnuts"
+msgstr "Haselnüsse"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Hide dishes with allergens"
+msgstr "Gerichte mit Allergenen ausblenden"
+
+#: packages/web/src/components/layout/AppShell.tsx
+msgid "Home"
+msgstr "Start"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Import JSON"
+msgstr "JSON importieren"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Import study backup JSON"
+msgstr "Studien-Backup als JSON importieren"
+
+#. placeholder {0}: result.gradeCount
+#. placeholder {1}: result.eventCount
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Imported {0} modules and {1} schedule items."
+msgstr "{0} Module und {1} Einträge importiert."
+
+#: packages/web/src/components/layout/LegalLinks.tsx
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Imprint"
+msgstr "Impressum"
+
+#: packages/web/src/features/home/LegalLinksNote.tsx
+msgid "Imprint and privacy policy"
+msgstr "Impressum und Datenschutzerklärung"
+
+#: packages/web/src/features/timeline/StorageSafetyNotice.tsx
+msgid "In Safari: tap the share icon, then Add to Home Screen."
+msgstr "In Safari: Tippe auf das Teilen-Symbol und wähle dann „Zum Home-Bildschirm hinzufügen“."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Independent project"
+msgstr "Unabhängiges Projekt"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Installed as an app. Your data is kept even when you do not use it for a while."
+msgstr "Als App installiert. Deine Daten bleiben erhalten, auch wenn du sie eine Zeit lang nicht nutzt."
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "Interactive LMU campus map"
+msgstr "Interaktive LMU-Campuskarte"
+
+#: packages/web/src/features/home/WelcomeNotice.tsx
+msgid "It was built in two days, so expect rough edges."
+msgstr "Gebaut in zwei Tagen, rechne also mit Ecken und Kanten."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Keep data stored"
+msgstr "Daten dauerhaft speichern"
+
+#: packages/web/src/features/timeline/StorageSafetyNotice.tsx
+msgid "Keep your data on this device"
+msgstr "Deine Daten auf diesem Gerät behalten"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Keeping data stored"
+msgstr "Gespeicherte Daten behalten"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Language"
+msgstr "Sprache"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Language and theme"
+msgstr "Sprache und Erscheinungsbild"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Language, app theme, and OLED pure black surfaces."
+msgstr "Sprache, Erscheinungsbild und reines Schwarz für dunkle Flächen."
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Learning center"
+msgstr "Lernzentrum"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Learning centers"
+msgstr "Lernzentren"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Lecture"
+msgstr "Vorlesung"
+
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Lecture period"
+msgstr "Vorlesungszeit"
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Lecture start"
+msgstr "Vorlesungsbeginn"
+
+#. placeholder {0}: formatIsoDate(semester.lectureStartDate, locale, { day: 'numeric', month: 'short', year: 'numeric' })
+#. placeholder {1}: formatIsoDate(semester.lectureEndDate, locale, { day: 'numeric', month: 'short', year: 'numeric' })
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Lectures: {0} – {1}"
+msgstr "Vorlesungszeit: {0} – {1}"
+
+#: packages/web/src/components/layout/LegalLinks.tsx
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Legal"
+msgstr "Rechtliches"
+
+#: packages/web/src/components/layout/AppShell.tsx
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Libraries"
+msgstr "Bibliotheken"
+
+#: packages/web/src/App.tsx
+msgid "Libraries · Wandelgang"
+msgstr "Bibliotheken · Wandelgang"
+
+#: packages/web/src/components/layout/AppShell.tsx
+msgid "Library"
+msgstr "UB"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Library groups"
+msgstr "Bibliotheksgruppen"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Library opening hours could not be loaded."
+msgstr "Öffnungszeiten der Bibliotheken konnten nicht geladen werden."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "License notices of the open-source packages this app includes."
+msgstr "Lizenzhinweise der Open-Source-Pakete, die diese App enthält."
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Light"
+msgstr "Hell"
+
+#: packages/web/src/features/campus/CampusView.tsx
+msgid "Links"
+msgstr "Links"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "List"
+msgstr "Liste"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "LMU faculty"
+msgstr "LMU-Fakultät"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "LMU Newsroom"
+msgstr "LMU Newsroom"
+
+#: packages/web/src/components/ui/Primitives.tsx
+msgid "Loading"
+msgstr "Wird geladen"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Lupin"
+msgstr "Lupinen"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Map"
+msgstr "Karte"
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "Map area"
+msgstr "Kartenbereich"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Matching buildings"
+msgstr "Passende Gebäude"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Matching rooms"
+msgstr "Passende Räume"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Meat"
+msgstr "Fleisch"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Media"
+msgstr "Medien"
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "Medicine, city center"
+msgstr "Medizin Innenstadt"
+
+#: packages/web/src/components/layout/AppShell.tsx
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/mensa/mensaLabels.ts
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Mensa"
+msgstr "Mensa"
+
+#: packages/web/src/App.tsx
+msgid "Mensa · Wandelgang"
+msgstr "Mensa · Wandelgang"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Mensa preferences"
+msgstr "Mensa-Einstellungen"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Mensa price tier"
+msgstr "Mensa-Preiskategorie"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Mensa price tier, dietary filters, and your LMU faculty."
+msgstr "Mensa-Preiskategorie, Ernährungsfilter und deine LMU-Fakultät."
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Menu dates"
+msgstr "Speiseplan-Tage"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Menus could not be loaded right now."
+msgstr "Speisepläne konnten gerade nicht geladen werden."
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Milk and lactose"
+msgstr "Milch und Laktose"
+
+#: packages/web/src/components/layout/AppShell.tsx
+msgid "Mobile navigation"
+msgstr "Mobile Navigation"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Module title"
+msgstr "Modultitel"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Molluscs"
+msgstr "Weichtiere"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Monday"
+msgstr "Montag"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Music"
+msgstr "Musik"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Mustard"
+msgstr "Senf"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "My schedule"
+msgstr "Mein Stundenplan"
+
+#: packages/web/src/features/campus/CampusView.tsx
+msgid "News"
+msgstr "Nachrichten"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "No buildings or rooms match this search query."
+msgstr "Keine Gebäude oder Räume passen zu dieser Suche."
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "No campus cinema screenings are available right now."
+msgstr "Derzeit sind keine Unikino-Vorstellungen verfügbar."
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "No canteens match your filter."
+msgstr "Keine Mensen passen zu deinem Filter."
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "No dishes match the active dietary or search filters."
+msgstr "Keine Gerichte passen zu den aktiven Filtern."
+
+#: packages/web/src/features/mensa/DishRow.tsx
+msgid "No further dates are listed in the current menus."
+msgstr "Für die aktuellen Speisepläne sind keine weiteren Termine hinterlegt."
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "No libraries match your current filter."
+msgstr "Keine Bibliotheken passen zum gewählten Filter."
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "No LMU newsroom articles are available right now."
+msgstr "Derzeit sind keine LMU-Newsroom-Artikel verfügbar."
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "No menu is published for this canteen on the selected day."
+msgstr "Für diesen Tag liegt kein Speiseplan für diese Mensa vor."
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "No rooms on this floor match your filter."
+msgstr "Keine Räume auf dieser Etage passen zum Filter."
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "No student clubs match your current filter."
+msgstr "Keine Hochschulgruppen passen zum gewählten Filter."
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "No upcoming campus cinema screenings are available right now."
+msgstr "Derzeit sind keine kommenden Unikino-Vorstellungen verfügbar."
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "No upcoming milestones are listed for the current schedule."
+msgstr "Für den aktuellen Zeitraum sind keine bevorstehenden Termine eingetragen."
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "No ZHS sports courses match your current search."
+msgstr "Keine ZHS-Sportkurse passen zu deiner Suche."
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Not selected"
+msgstr "Nicht ausgewählt"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Oats"
+msgstr "Hafer"
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "Oberschleißheim"
+msgstr "Oberschleißheim"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Off. All listed ZHS Munich courses are shown."
+msgstr "Aus. Alle gelisteten Kurse des ZHS München werden angezeigt."
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Off. Dark mode uses warm charcoal surfaces."
+msgstr "Aus. Der Dunkelmodus nutzt warme dunkle Grauflächen."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Off. The browser can clear stored data when it runs low on space."
+msgstr "Aus. Der Browser kann gespeicherte Daten löschen, wenn ihm der Speicherplatz ausgeht."
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Official LMU portals"
+msgstr "Offizielle LMU-Portale"
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+#: packages/web/src/features/rooms/BuildingList.tsx
+msgid "Official Roomfinder"
+msgstr "Offizieller Raumfinder"
+
+#: packages/web/src/components/layout/AppShell.tsx
+msgid "Offline. Saved menus, rooms, and dates stay available on this device."
+msgstr "Offline. Gespeicherte Speisepläne, Räume und Termine bleiben auf diesem Gerät verfügbar."
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "On. Dark surfaces use pure black while keeping dark borders and text contrast."
+msgstr "An. Dunkle Flächen nutzen reines Schwarz, während Rahmen und Kontraste erhalten bleiben."
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "On. Only courses with open booking status are shown."
+msgstr "An. Es werden nur Kurse mit offenem Buchungsstatus angezeigt."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "On. Your data stays on this device even when the browser runs low on space."
+msgstr "An. Deine Daten bleiben auf diesem Gerät, auch wenn dem Browser der Speicherplatz ausgeht."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Open"
+msgstr "Öffnen"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Open imprint"
+msgstr "Impressum öffnen"
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Open map"
+msgstr "Karte öffnen"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "Open Mensa to browse menus and select favorite canteens."
+msgstr "Öffne die Mensa-Ansicht, um Speisepläne zu sehen und Favoriten zu speichern."
+
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Open now"
+msgstr "Jetzt geöffnet"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Open privacy policy"
+msgstr "Datenschutzerklärung öffnen"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Open software licenses"
+msgstr "Software-Lizenzen öffnen"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Open source code"
+msgstr "Quellcode öffnen"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Open until {closes}"
+msgstr "Geöffnet bis {closes}"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Opens at {opens}"
+msgstr "Öffnet um {opens}"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Other"
+msgstr "Sonstiges"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Passed"
+msgstr "Bestanden"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Peanuts"
+msgstr "Erdnüsse"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Phenylalanine source"
+msgstr "Phenylalaninquelle"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Phosphate"
+msgstr "Phosphat"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Pistachios"
+msgstr "Pistazien"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Pork"
+msgstr "Schwein"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Preferences reset on this device"
+msgstr "Einstellungen auf diesem Gerät zurückgesetzt"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Preservative"
+msgstr "Konservierungsstoff"
+
+#. placeholder {0}: priceGroupLabel(priceGroup)
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Prices: {0}"
+msgstr "Preise: {0}"
+
+#: packages/web/src/components/layout/AppShell.tsx
+msgid "Primary navigation"
+msgstr "Hauptnavigation"
+
+#: packages/web/src/components/layout/LegalLinks.tsx
+msgid "Privacy"
+msgstr "Datenschutz"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Privacy and storage"
+msgstr "Datenschutz und Speicher"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Privacy policy"
+msgstr "Datenschutzerklärung"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Pure black"
+msgstr "Reines Schwarz"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "Quick room search"
+msgstr "Schnelle Raumsuche"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Read on lmu.de"
+msgstr "Auf lmu.de lesen"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Recorded modules"
+msgstr "Erfasste Module"
+
+#: packages/web/src/components/layout/AppUpdateNotice.tsx
+msgid "Reload"
+msgstr "Neu laden"
+
+#. placeholder {0}: entry.title
+#. placeholder {0}: item.title
+#: packages/web/src/features/timeline/GradesPanel.tsx
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Remove {0}"
+msgstr "{0} entfernen"
+
+#. placeholder {0}: building.title
+#. placeholder {0}: library.name
+#: packages/web/src/features/libraries/LibrariesView.tsx
+#: packages/web/src/features/rooms/BuildingList.tsx
+msgid "Remove {0} from favorites"
+msgstr "{0} aus Favoriten entfernen"
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Remove building from favorites"
+msgstr "Gebäude aus Favoriten entfernen"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Remove canteen from favorites"
+msgstr "Mensa aus Favoriten entfernen"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Repeat weekly"
+msgstr "Wöchentlich wiederholen"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Reset preferences"
+msgstr "Einstellungen zurücksetzen"
+
+#: packages/web/src/components/ui/ErrorBoundary.tsx
+#: packages/web/src/components/ui/Primitives.tsx
+msgid "Retry"
+msgstr "Erneut versuchen"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Room or building"
+msgstr "Raum oder Gebäude"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Room search could not be completed."
+msgstr "Die Raumsuche konnte nicht abgeschlossen werden."
+
+#: packages/web/src/components/layout/AppShell.tsx
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Roomfinder"
+msgstr "Raumfinder"
+
+#: packages/web/src/App.tsx
+msgid "Roomfinder · Wandelgang"
+msgstr "Raumfinder · Wandelgang"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Roomfinder view mode"
+msgstr "Raumfinder-Ansicht"
+
+#: packages/web/src/components/layout/AppShell.tsx
+msgid "Rooms"
+msgstr "Räume"
+
+#. placeholder {0}: activeFloor.name
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Rooms on {0}"
+msgstr "Räume in {0}"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Rye"
+msgstr "Roggen"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Saturday"
+msgstr "Samstag"
+
+#. placeholder {0}: building.title
+#. placeholder {0}: library.name
+#: packages/web/src/features/libraries/LibrariesView.tsx
+#: packages/web/src/features/rooms/BuildingList.tsx
+msgid "Save {0} as favorite"
+msgstr "{0} als Favorit speichern"
+
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Save building as favorite"
+msgstr "Gebäude als Favorit speichern"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Save canteen as favorite"
+msgstr "Mensa als Favorit speichern"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+#: packages/web/src/features/rooms/BuildingDetailView.tsx
+msgid "Saved"
+msgstr "Gespeichert"
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Schedule"
+msgstr "Stundenplan"
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "Schwabing West"
+msgstr "Schwabing West"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Search libraries"
+msgstr "Bibliotheken durchsuchen"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Search libraries or subjects"
+msgstr "Bibliotheken oder Fächer suchen"
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Search LMU buildings, lecture halls, and rooms."
+msgstr "LMU-Gebäude, Hörsäle und Räume durchsuchen."
+
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Search LMU rooms and buildings"
+msgstr "LMU-Räume und Gebäude suchen"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Search portals and student benefits"
+msgstr "Portale und Vorteile für Studierende suchen"
+
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/rooms/RoomfinderView.tsx
+msgid "Search rooms, buildings, or streets"
+msgstr "Räume, Gebäude oder Straßen"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Search student clubs"
+msgstr "Hochschulgruppen suchen"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Search student clubs or councils"
+msgstr "Hochschulgruppen oder Fachschaften suchen"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Search ZHS sports courses"
+msgstr "ZHS-Sportkurse suchen"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Search ZHS sports, categories, or locations"
+msgstr "ZHS-Sport, Kategorien oder Standorte durchsuchen"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Semester"
+msgstr "Semester"
+
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Semester break"
+msgstr "Vorlesungsfreie Zeit"
+
+#: packages/web/src/components/layout/AppShell.tsx
+#: packages/web/src/features/home/HomeView.tsx
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Semester dates"
+msgstr "Semestertermine"
+
+#: packages/web/src/App.tsx
+msgid "Semester dates · Wandelgang"
+msgstr "Semestertermine · Wandelgang"
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Semester dates could not be loaded."
+msgstr "Semestertermine konnten nicht geladen werden."
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Semester progress"
+msgstr "Semesterfortschritt"
+
+#. placeholder {0}: formatIsoDate(semester.startDate, locale, { day: 'numeric', month: 'short', year: 'numeric' })
+#. placeholder {1}: formatIsoDate(semester.endDate, locale, { day: 'numeric', month: 'short', year: 'numeric' })
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Semester: {0} – {1}"
+msgstr "Semester: {0} – {1}"
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Semesters"
+msgstr "Semester"
+
+#: packages/web/src/features/settings/SettingsLayout.tsx
+msgid "Server"
+msgstr "Server"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Sesame"
+msgstr "Sesam"
+
+#: packages/web/src/components/layout/AppShell.tsx
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: packages/web/src/App.tsx
+msgid "Settings · Wandelgang"
+msgstr "Einstellungen · Wandelgang"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Settings sections"
+msgstr "Einstellungsbereiche"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Show all clubs"
+msgstr "Alle Hochschulgruppen anzeigen"
+
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Show all dishes"
+msgstr "Alle Gerichte anzeigen"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Show all libraries"
+msgstr "Alle Bibliotheken anzeigen"
+
+#: packages/web/src/features/rooms/BuildingList.tsx
+msgid "Show floors"
+msgstr "Stockwerke anzeigen"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Single date"
+msgstr "Einzeltermin"
+
+#: packages/web/src/components/layout/AppShell.tsx
+msgid "Skip to content"
+msgstr "Zum Inhalt springen"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Software"
+msgstr "Software"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Software licenses"
+msgstr "Software-Lizenzen"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Source code"
+msgstr "Quellcode"
+
+#: packages/web/src/features/home/WelcomeNotice.tsx
+msgid "Source code on GitHub"
+msgstr "Quellcode auf GitHub"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Soy"
+msgstr "Soja"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Spelt"
+msgstr "Dinkel"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Sports"
+msgstr "Sport"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Staff"
+msgstr "Bedienstete"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Start time"
+msgstr "Startzeit"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Startups"
+msgstr "Startups"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Storage location, privacy, and app version."
+msgstr "Speicherort, Datenschutz und App-Version."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Stored on this device"
+msgstr "Auf diesem Gerät gespeichert"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Stored on this device only. Export to any calendar app as an .ics file."
+msgstr "Nur auf diesem Gerät gespeichert. Lässt sich als .ics-Datei in jede Kalender-App exportieren."
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Stored on this device to personalize your campus workspace."
+msgstr "Auf diesem Gerät gespeichert, um deine Campus-Ansicht anzupassen."
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "StuBistro"
+msgstr "StuBistro"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "StuCafé"
+msgstr "StuCafé"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Student benefits"
+msgstr "Vorteile für Studierende"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Student council"
+msgstr "Fachschaft"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Students"
+msgstr "Studierende"
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Study dates and tools"
+msgstr "Termine und Werkzeuge fürs Studium"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Study profile"
+msgstr "Studienprofil"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "Subject library"
+msgstr "Fachbibliothek"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Sugar and sweetener"
+msgstr "Zucker und Süßungsmittel"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Sulfites"
+msgstr "Sulfite"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Sulfured"
+msgstr "Geschwefelt"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Sunday"
+msgstr "Sonntag"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Sustainability"
+msgstr "Nachhaltigkeit"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Sweetener"
+msgstr "Süßungsmittel"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "System"
+msgstr "System"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "System follows your device appearance and switches automatically between Light and Dark."
+msgstr "System folgt deinem Gerät und wechselt automatisch zwischen Hell und Dunkel."
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "System uses your browser language when available and falls back to English."
+msgstr "System nutzt deine Browsersprache, sofern verfügbar, und sonst Englisch."
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Target"
+msgstr "Ziel"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Target ECTS"
+msgstr "ECTS-Ziel"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Tech"
+msgstr "Tech"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "The end time must be after the start time."
+msgstr "Die Endzeit muss nach der Startzeit liegen."
+
+#: packages/web/src/features/home/LegalLinksNote.tsx
+#: packages/web/src/features/home/WelcomeNotice.tsx
+msgid "The imprint and the privacy policy are always at the foot of each tab."
+msgstr "Impressum und Datenschutzerklärung stehen immer am Fuß jedes Tabs."
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "The selected file is not a valid Wandelgang study backup."
+msgstr "Die ausgewählte Datei ist keine gültige Wandelgang-Studiensicherung."
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "The selected file is too large."
+msgstr "Die ausgewählte Datei ist zu groß."
+
+#: packages/web/src/features/home/WelcomeNotice.tsx
+msgid "The source code is on GitHub. You can also find the link in Settings."
+msgstr "Der Quellcode liegt auf GitHub. Den Link findest du auch in den Einstellungen."
+
+#: packages/web/src/features/settings/SettingsLayout.tsx
+msgid "This device"
+msgstr "Dieses Gerät"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "This entry could not be saved. Check the title, date, and room."
+msgstr "Dieser Eintrag konnte nicht gespeichert werden. Prüfe Titel, Datum und Raum."
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "This module could not be saved. Check the title and semester."
+msgstr "Dieses Modul konnte nicht gespeichert werden. Prüfe Titel und Semester."
+
+#: packages/web/src/components/ui/ErrorBoundary.tsx
+msgid "This section could not be displayed."
+msgstr "Dieser Bereich konnte nicht angezeigt werden."
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Thursday"
+msgstr "Donnerstag"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Title"
+msgstr "Titel"
+
+#: packages/web/src/features/home/WelcomeNotice.tsx
+msgid "To keep your schedule and grades, install the app. On iPhone, open it in Safari, tap the share icon, then Add to Home Screen. On Android, most Chromium-based browsers such as Chrome offer Install app in their menu."
+msgstr "Damit dein Stundenplan und deine Noten erhalten bleiben, installiere die App. Auf dem iPhone öffnest du sie in Safari, tippst auf das Teilen-Symbol und wählst „Zum Home-Bildschirm hinzufügen“. Auf Android bieten die meisten Chromium-basierten Browser wie Chrome im Menü „App installieren“ an."
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "Today at LMU"
+msgstr "Heute an der LMU"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Transport"
+msgstr "Mobilität"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Tree nuts"
+msgstr "Schalenfrüchte"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Tuesday"
+msgstr "Dienstag"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Tutorial"
+msgstr "Übung"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Type"
+msgstr "Typ"
+
+#: packages/web/src/features/libraries/LibrariesView.tsx
+msgid "UB website"
+msgstr "UB-Website"
+
+#: packages/web/src/features/timeline/GradesPanel.tsx
+msgid "Ungraded pass"
+msgstr "Unbenotet bestanden"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "University Library"
+msgstr "Universitätsbibliothek"
+
+#: packages/web/src/features/campus/CampusView.tsx
+msgid "University sports"
+msgstr "Hochschulsport"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Upcoming"
+msgstr "Kommende"
+
+#: packages/web/src/features/mensa/DishRow.tsx
+msgid "Upcoming dates"
+msgstr "Kommende Termine"
+
+#: packages/web/src/features/mensa/DishRow.tsx
+msgid "Upcoming dates could not be loaded."
+msgstr "Kommende Termine konnten nicht geladen werden."
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Upcoming milestones"
+msgstr "Bevorstehende Termine"
+
+#: packages/web/src/components/layout/AppUpdateNotice.tsx
+msgid "Update available (v{version})"
+msgstr "Update verfügbar (v{version})"
+
+#. placeholder {0}: formatTimestamp(query.data.updatedAt, locale)
+#: packages/web/src/features/libraries/LibrariesView.tsx
+#: packages/web/src/features/mensa/MensaView.tsx
+msgid "Updated {0}"
+msgstr "Aktualisiert {0}"
+
+#: packages/web/src/features/settings/SettingsView.tsx
+msgid "Used for dish prices across all Studentenwerk canteens."
+msgstr "Wird für die Gerichtspreise aller Mensen des Studierendenwerks verwendet."
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Veal"
+msgstr "Kalb"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Vegan"
+msgstr "Vegan"
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Vegetarian"
+msgstr "Vegetarisch"
+
+#: packages/web/src/features/home/HomeView.tsx
+msgid "View current lecture periods and deadlines."
+msgstr "Aktuelle Vorlesungszeiten und Fristen ansehen."
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Walnuts"
+msgstr "Walnüsse"
+
+#: packages/web/src/App.tsx
+msgid "Wandelgang — Campus app for LMU Munich"
+msgstr "Wandelgang — Campus-App für die LMU München"
+
+#: packages/web/src/features/home/WelcomeNotice.tsx
+msgid "Wandelgang is an alternative to an app that many students liked and that its developers have since switched off. It is an independent student project and is not affiliated with LMU Munich or LMU Students."
+msgstr "Wandelgang ist eine Alternative zu einer App, die viele Studierende mochten und die ihre Entwickler inzwischen abgeschaltet haben. Es ist ein unabhängiges studentisches Projekt und weder mit der LMU München noch mit LMU Students verbunden."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Wandelgang is free software under the GNU AGPL, version 3 or later. Its source code is public."
+msgstr "Wandelgang ist freie Software unter der GNU AGPL, Version 3 oder neuer. Der Quellcode ist öffentlich."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Wandelgang is not affiliated with LMU Munich or LMU Students."
+msgstr "Wandelgang ist weder mit der LMU München noch mit LMU Students verbunden."
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Waxed"
+msgstr "Gewachst"
+
+#: packages/web/src/features/campus/ClubsPanel.tsx
+msgid "Website"
+msgstr "Website"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+#. placeholder {0}: weekdayLabel(item.weeklyDay)
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Weekly · {0}"
+msgstr "Wöchentlich · {0}"
+
+#: packages/web/src/features/home/WelcomeNotice.tsx
+msgid "Welcome to Wandelgang"
+msgstr "Willkommen bei Wandelgang"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "What stays on your device, what the server stores, and which third parties are contacted."
+msgstr "Was auf deinem Gerät bleibt, was der Server speichert und welche Dritten kontaktiert werden."
+
+#: packages/web/src/features/mensa/mensaLabels.ts
+msgid "Wheat"
+msgstr "Weizen"
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Who runs this installation and how to reach them."
+msgstr "Wer diese Installation betreibt und wie du sie erreichst."
+
+#: packages/web/src/features/timeline/TimelineView.tsx
+msgid "Winter break"
+msgstr "Weihnachtspause"
+
+#: packages/web/src/features/campus/CampusLists.tsx
+msgid "Your faculty"
+msgstr "Deine Fakultät"
+
+#: packages/web/src/features/timeline/PersonalSchedulePanel.tsx
+msgid "Your personal lectures, exams, and deadlines appear here once added."
+msgstr "Deine persönlichen Vorlesungen, Klausuren und Fristen erscheinen hier, sobald du sie hinzufügst."
+
+#: packages/web/src/features/timeline/StorageSafetyNotice.tsx
+msgid "Your schedule and grades are stored only on this device."
+msgstr "Dein Stundenplan und deine Noten werden nur auf diesem Gerät gespeichert."
+
+#: packages/web/src/features/settings/SettingsDataTab.tsx
+msgid "Your theme, language, favorites, dining filters, personal schedule, and grades are stored on this device only. No account or tracking is used."
+msgstr "Erscheinungsbild, Sprache, Favoriten, Mensa-Filter, persönlicher Stundenplan und Noten werden nur auf diesem Gerät gespeichert. Ohne Konto und ohne Tracking."
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "Zoom in"
+msgstr "Vergrößern"
+
+#: packages/web/src/features/rooms/CampusMap.tsx
+msgid "Zoom out"
+msgstr "Verkleinern"

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "aliasesByBuildingId": {
+    "bt0030": ["GSP", "Hauptgebäude", "HGB", "Audimax", "Große Aula", "Zentralbibliothek", "LMU"],
+    "bt0203": ["Schweinchenbau", "Schelling 3", "Schellingstraße 3", "Philologie"],
+    "bt0050": ["Physik", "Schelling 4", "Schellingstraße 4"],
+    "bt0070": ["Historicum", "Geschichte", "Schelling 12"],
+    "bt1003": ["Mathebau", "Mathe", "Mathematik", "Physik", "Theresienstraße 39", "Theresienstraße 37", "Theresienstraße 41"],
+    "bt7070": ["Informatik", "Medieninformatik", "Oettingen", "Oettingenstraße 67", "Politikwissenschaft", "Ethnologie"],
+    "bt0407": ["BWL", "VWL", "Wirtschaft", "Statistik", "Ludwigstraße 28"],
+    "bt0410": ["BWL", "VWL", "Wirtschaft", "Statistik", "Ludwigstraße 28", "Vordergebäude"],
+    "bt0420": ["Jura", "Rechtswissenschaft", "VWL", "Juristische Fakultät", "Prof-Huber-Platz 2"],
+    "bt0601": ["Psychologie", "Pädagogik", "Leopoldstraße 13"],
+    "bt0040": ["Philologicum", "Ludwigstraße 25", "Ludwigstraße 27"],
+    "bt2971": ["Biozentrum", "Biologie", "Martinsried", "Großhaderner Straße 2"],
+    "bt1122": ["Geowissenschaften", "Geographie", "Geologie", "Luisenstraße 37"],
+    "bt1110": ["Paläontologie", "Geologie", "Richard-Wagner-Straße 10"],
+    "bt0800": ["Tiermedizin", "Veterinärmedizin", "Veterinärstraße 13"],
+    "bt1508": ["Anatomie", "Medizin", "Pettenkoferstraße 12"],
+    "bt2102": ["Klinikum Großhadern", "Medizin", "Marchioninistraße 27"],
+    "bt2955": ["Chemie", "Pharmazie", "Biochemie", "Butenandtstraße 5"]
+  }
+}

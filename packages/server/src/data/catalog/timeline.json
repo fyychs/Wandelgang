@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "semesters": [
+    {
+      "id": "ws2025",
+      "kind": "winter",
+      "label": { "en": "Winter Semester 2025/26", "de": "Wintersemester 2025/26" },
+      "startDate": "2025-10-01",
+      "endDate": "2026-03-31",
+      "lectureStartDate": "2025-10-13",
+      "lectureEndDate": "2026-02-06"
+    },
+    {
+      "id": "ss2026",
+      "kind": "summer",
+      "label": { "en": "Summer Semester 2026", "de": "Sommersemester 2026" },
+      "startDate": "2026-04-01",
+      "endDate": "2026-09-30",
+      "lectureStartDate": "2026-04-13",
+      "lectureEndDate": "2026-07-17"
+    },
+    {
+      "id": "ws2026",
+      "kind": "winter",
+      "label": { "en": "Winter Semester 2026/27", "de": "Wintersemester 2026/27" },
+      "startDate": "2026-10-01",
+      "endDate": "2027-03-31",
+      "lectureStartDate": "2026-10-12",
+      "lectureEndDate": "2027-02-05"
+    },
+    {
+      "id": "ss2027",
+      "kind": "summer",
+      "label": { "en": "Summer Semester 2027", "de": "Sommersemester 2027" },
+      "startDate": "2027-04-01",
+      "endDate": "2027-09-30",
+      "lectureStartDate": "2027-04-12",
+      "lectureEndDate": "2027-07-16"
+    },
+    {
+      "id": "ws2027",
+      "kind": "winter",
+      "label": { "en": "Winter Semester 2027/28", "de": "Wintersemester 2027/28" },
+      "startDate": "2027-10-01",
+      "endDate": "2028-03-31",
+      "lectureStartDate": "2027-10-18",
+      "lectureEndDate": "2028-02-11"
+    }
+  ],
+  "events": [
+    {
+      "id": "ws2025-lecture-start",
+      "semesterId": "ws2025",
+      "kind": "lecture_start",
+      "title": { "en": "Lectures begin", "de": "Vorlesungsbeginn" },
+      "startDate": "2025-10-13",
+      "endDate": "2025-10-13"
+    },
+    {
+      "id": "ws2025-winter-break",
+      "semesterId": "ws2025",
+      "kind": "winter_break",
+      "title": { "en": "Winter break", "de": "Winterferien" },
+      "startDate": "2025-12-24",
+      "endDate": "2026-01-06"
+    },
+    {
+      "id": "ws2025-break",
+      "semesterId": "ws2025",
+      "kind": "semester_break",
+      "title": { "en": "Semester break", "de": "Vorlesungsfreie Zeit" },
+      "startDate": "2026-02-07",
+      "endDate": "2026-04-12"
+    },
+    {
+      "id": "ss2026-lecture-start",
+      "semesterId": "ss2026",
+      "kind": "lecture_start",
+      "title": { "en": "Lectures begin", "de": "Vorlesungsbeginn" },
+      "startDate": "2026-04-13",
+      "endDate": "2026-04-13"
+    },
+    {
+      "id": "ss2026-break",
+      "semesterId": "ss2026",
+      "kind": "semester_break",
+      "title": { "en": "Semester break", "de": "Vorlesungsfreie Zeit" },
+      "startDate": "2026-07-18",
+      "endDate": "2026-10-11"
+    },
+    {
+      "id": "ws2026-lecture-start",
+      "semesterId": "ws2026",
+      "kind": "lecture_start",
+      "title": { "en": "Lectures begin", "de": "Vorlesungsbeginn" },
+      "startDate": "2026-10-12",
+      "endDate": "2026-10-12"
+    },
+    {
+      "id": "ws2026-winter-break",
+      "semesterId": "ws2026",
+      "kind": "winter_break",
+      "title": { "en": "Winter break", "de": "Winterferien" },
+      "startDate": "2026-12-24",
+      "endDate": "2027-01-06"
+    },
+    {
+      "id": "ws2026-fee",
+      "semesterId": "ws2026",
+      "kind": "fee_deadline",
+      "title": { "en": "Re-registration and semester fee window", "de": "Rückmeldung und Semesterbeitrag" },
+      "startDate": "2027-01-15",
+      "endDate": "2027-02-15"
+    },
+    {
+      "id": "ws2026-break",
+      "semesterId": "ws2026",
+      "kind": "semester_break",
+      "title": { "en": "Semester break", "de": "Vorlesungsfreie Zeit" },
+      "startDate": "2027-02-06",
+      "endDate": "2027-04-11"
+    },
+    {
+      "id": "ss2027-lecture-start",
+      "semesterId": "ss2027",
+      "kind": "lecture_start",
+      "title": { "en": "Lectures begin", "de": "Vorlesungsbeginn" },
+      "startDate": "2027-04-12",
+      "endDate": "2027-04-12"
+    },
+    {
+      "id": "ss2027-fee",
+      "semesterId": "ss2027",
+      "kind": "fee_deadline",
+      "title": { "en": "Re-registration and semester fee window", "de": "Rückmeldung und Semesterbeitrag" },
+      "startDate": "2027-07-01",
+      "endDate": "2027-08-15"
+    },
+    {
+      "id": "ss2027-break",
+      "semesterId": "ss2027",
+      "kind": "semester_break",
+      "title": { "en": "Semester break", "de": "Vorlesungsfreie Zeit" },
+      "startDate": "2027-07-17",
+      "endDate": "2027-10-17"
+    },
+    {
+      "id": "ws2027-lecture-start",
+      "semesterId": "ws2027",
+      "kind": "lecture_start",
+      "title": { "en": "Lectures begin", "de": "Vorlesungsbeginn" },
+      "startDate": "2027-10-18",
+      "endDate": "2027-10-18"
+    },
+    {
+      "id": "ws2027-winter-break",
+      "semesterId": "ws2027",
+      "kind": "winter_break",
+      "title": { "en": "Winter break", "de": "Winterferien" },
+      "startDate": "2027-12-24",
+      "endDate": "2028-01-06"
+    },
+    {
+      "id": "ws2027-break",
+      "semesterId": "ws2027",
+      "kind": "semester_break",
+      "title": { "en": "Semester break", "de": "Vorlesungsfreie Zeit" },
+      "startDate": "2028-02-12",
+      "endDate": "2028-04-09"
+    }
+  ]
+}

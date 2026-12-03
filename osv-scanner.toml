@@ -1,0 +1,11 @@
+# osv-scanner exceptions (S42): each says why the finding cannot reach people and when it is looked at again.
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+ignoreUntil = 2027-01-31
+reason = "minimatch 10.x is a dev-only dependency of typescript-eslint (lint). It is neither in the web bundle nor in the runtime image, and the fix is only in the 11.x major, which typescript-estree does not accept yet."
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+ignoreUntil = 2027-01-31
+reason = "Same dev-only minimatch 10.x of typescript-eslint as above; fixed only in 11.x."

@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en" data-app="lmu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#00883a" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1a1815" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- The server replaces this block with the page's link preview (S50, renderLegalHeadMeta in seo/meta.ts) -->
+    <!-- wandelgang:meta:start -->
+    <meta
+      name="description"
+      content="Privacy policy for the Wandelgang app: what stays on your device, what the server stores, and which third parties are contacted."
+    />
+    <title>Privacy policy · Wandelgang</title>
+    <!-- wandelgang:meta:end -->
+    <script src="/theme-init.js"></script>
+    <link rel="stylesheet" href="/amsy.css" />
+    <link rel="stylesheet" href="/legal.css" />
+  </head>
+  <body>
+    <main class="legal">
+      <header class="legal-header">
+        <img src="/icon.svg" alt="" width="40" height="40" />
+        <a href="/">Wandelgang</a>
+      </header>
+
+      <nav class="legal-languages" aria-label="Language">
+        <a href="#en" lang="en">English</a>
+        <a href="#de" lang="de">Deutsch</a>
+      </nav>
+
+      <article id="en" lang="en">
+        <h1>Privacy policy</h1>
+        <p class="legal-meta">Version 1.3 · Effective 2 December 2026</p>
+
+        <div class="legal-note">
+          <strong>At a glance:</strong> Wandelgang has no accounts, no advertising, no analytics, and no tracking. Your preferences,
+          favorites, personal schedule, and grades stay on your device. The server stores only public campus data and a translation cache;
+          it does not keep a user profile.
+        </div>
+
+        <h2>1. Who is responsible</h2>
+        <p>
+          This installation is operated by the person or organisation named in the <a href="/imprint.html">imprint</a>. They are the
+          controller for the processing described here. Contact them there with privacy questions or requests. The app itself does not
+          collect a contact address. Wandelgang is an independent student project; it is not an official LMU service and is not affiliated
+          with or endorsed by LMU Munich.
+        </p>
+
+        <h2>2. What stays on your device</h2>
+        <p>The app stores the following information in your browser's local storage so the requested features work without an account:</p>
+        <ul>
+          <li>
+            <strong>Preferences:</strong> theme (System, Light, Dark, Pure black), language, favorite canteens, buildings, and libraries,
+            Mensa price tier, dietary filters, excluded allergens, and selected faculty.
+          </li>
+          <li>
+            <strong>Personal study data:</strong> your course and exam schedule and your grades/ECTS entries. You can export this as a JSON
+            file or delete it at any time.
+          </li>
+          <li>
+            <strong>Offline cache:</strong> the most recent public campus data (menus, opening hours, cinema, sports, news, Roomfinder
+            results) so the app remains readable offline.
+          </li>
+          <li>
+            <strong>Small UI state:</strong> whether you dismissed the welcome card, the note on where the legal links are, and the storage
+            notice, and the theme bootstrap value.
+          </li>
+        </ul>
+        <p>
+          This data is not sent to the server. It stays in your browser until you clear it in
+          <strong>Settings → Data and about → Reset</strong>, clear the site data in your browser, or uninstall the app. If the browser
+          grants persistent storage, it protects this data from storage-pressure eviction; it does not make it visible to the operator.
+        </p>
+
+        <h2>3. What the server stores</h2>
+        <p>
+          The server keeps a cache of publicly available campus information: Mensa menus, UB library opening hours, campus cinema
+          programmes, ZHS sports courses, LMU Newsroom articles, the Roomfinder index, sync status, and the translation cache for public
+          German text. It has no user accounts, no profiles, no cookies, and no database of personal data. The translation cache contains
+          the public source text and its English translation, not user input.
+        </p>
+
+        <h2>4. Technical request data</h2>
+        <p>
+          To deliver the app and protect it from abuse, the web server processes technical request data such as your IP address, the time of
+          the request, the requested path, and your browser's user agent. The app server itself does not keep an access log. The hosting
+          provider or reverse proxy in front of it may keep technical logs; the operator controls their configuration and retention. The
+          server does not store IP addresses in its database and does not link them to a user profile. Roomfinder search terms are kept in
+          the page URL and your browser history on your device; other search fields stay only in memory. The server answers searches but
+          does not log them.
+        </p>
+
+        <h2>5. Third parties</h2>
+        <ul>
+          <li>
+            <strong>basemap.de / BKG:</strong> when you open the interactive campus map, your browser loads map tiles directly from the
+            Bundesamt für Kartographie und Geodäsie. BKG receives your IP address, browser user agent, the tile request, and the map
+            coordinates you view (which reveal the approximate area); the app sets a no-referrer policy. BKG's server also sets a technical
+            security cookie of its own in your browser. Wandelgang itself sets no cookies, and the tiles load only after you open the map.
+          </li>
+          <li>
+            <strong>LMU, UniFilm, and campus sources:</strong> news images and some programme images are loaded directly from the respective
+            campus servers, which receive your IP address and user agent. Opening an official LMU, UB, ZHS, cinema, or OpenStreetMap link is
+            your choice and leads to that third party's site.
+          </li>
+          <li>
+            <strong>GWDG SAIA (optional translation):</strong> if the operator configures an LLM API key, the server sends public German
+            campus text (menus, categories, library notices, sports, news titles and teasers) to the configured OpenAI-compatible endpoint
+            for translation. It never sends your preferences, schedule, grades, or other device data. If the operator uses a different
+            endpoint, that provider receives the same public text.
+          </li>
+          <li>
+            <strong>Campus sources:</strong> the server fetches public menus, opening hours, programmes, sports, and news from the
+            respective campus sites. Those sites see the server's IP address and a self-identifying user agent, not your device's.
+          </li>
+          <li>
+            <strong>Hosting provider:</strong> the server runs on infrastructure chosen by the operator, which processes the technical
+            request data needed to operate it.
+          </li>
+        </ul>
+
+        <h2>6. Cookies and local storage</h2>
+        <p>
+          The app sets no cookies. It uses local storage only for the functions you request (preferences, personal study data, offline
+          cache, and the small UI state above). Under § 25(2) TDDDG this is strictly necessary storage, so no consent banner is shown. Apart
+          from the technical security cookie the map tile server sets when you open the map (section 5), there are no third-party cookies,
+          tracking pixels, or advertising identifiers.
+        </p>
+
+        <h2>7. Purposes and legal bases</h2>
+        <p>
+          The server processes technical request data to provide the app and keep it secure (Art. 6(1)(f) GDPR: legitimate interests in
+          operating a free campus information service). Device storage is used to provide the features you request (§ 25(2) TDDDG). No
+          special-category data is processed, and there is no automated decision-making or profiling.
+        </p>
+
+        <h2>8. Retention</h2>
+        <ul>
+          <li>Public feed data and the translation cache remain until they are replaced or the database is removed by the operator.</li>
+          <li>Device data remains until you reset it in Settings, clear site data, or uninstall the app.</li>
+          <li>Technical logs, if the hosting provider keeps any, follow the operator's retention settings.</li>
+        </ul>
+
+        <h2>9. Your rights</h2>
+        <p>
+          You can view and erase the data stored on your device in Settings, and export your schedule and grades before resetting. Because
+          the server holds no personal profile, there is usually nothing to access or erase there. You can contact the operator with
+          questions or requests, and you have the right to complain to a data protection supervisory authority, for example the Bavarian
+          State Office for Data Protection Supervision (BayLDA).
+        </p>
+
+        <h2>10. Children</h2>
+        <p>The app is intended for university students and is not directed at children under 16.</p>
+
+        <h2>11. Changes</h2>
+        <p>
+          If the app's data flows change, this policy is updated and the version/date above changes. Material changes are noted in the app's
+          changelog.
+        </p>
+      </article>
+
+      <article id="de" lang="de">
+        <h1>Datenschutzerklärung</h1>
+        <p class="legal-meta">Version 1.3 · Gültig ab 2. Dezember 2026</p>
+
+        <div class="legal-note">
+          <strong>Kurz gesagt:</strong> Wandelgang hat keine Konten, keine Werbung, keine Analyse und kein Tracking. Erscheinungsbild,
+          Favoriten, persönlicher Stundenplan und Noten bleiben auf deinem Gerät. Der Server speichert nur öffentliche Campusdaten und einen
+          Übersetzungscache; er führt kein Nutzerprofil.
+        </div>
+
+        <h2>1. Verantwortlich</h2>
+        <p>
+          Diese Installation betreibt die Person oder Organisation, die im <a href="/imprint.html">Impressum</a> genannt ist. Sie ist
+          verantwortlich für die hier beschriebene Verarbeitung. Wende dich dort mit Datenschutzfragen oder Anliegen an sie. Die App selbst
+          erhebt keine Kontaktadresse. Wandelgang ist ein unabhängiges studentisches Projekt; es ist kein offizieller Dienst der LMU und
+          weder mit der LMU München verbunden noch von ihr empfohlen.
+        </p>
+
+        <h2>2. Was auf deinem Gerät bleibt</h2>
+        <p>
+          Die App speichert die folgenden Informationen im lokalen Speicher deines Browsers, damit die gewünschten Funktionen ohne Konto
+          funktionieren:
+        </p>
+        <ul>
+          <li>
+            <strong>Einstellungen:</strong> Erscheinungsbild (System, Hell, Dunkel, Reines Schwarz), Sprache, Favoriten für Mensen, Gebäude
+            und Bibliotheken, Mensa-Preisgruppe, Ernährungsfilter, ausgeschlossene Allergene und ausgewählte Fakultät.
+          </li>
+          <li>
+            <strong>Persönliche Studiendaten:</strong> dein Kurs- und Prüfungsplan sowie deine Noten- und ECTS-Einträge. Du kannst sie als
+            JSON-Datei exportieren oder jederzeit löschen.
+          </li>
+          <li>
+            <strong>Offline-Cache:</strong> die zuletzt geladenen öffentlichen Campusdaten (Speisepläne, Öffnungszeiten, Kino, Sport,
+            Nachrichten, Raumfinder-Ergebnisse), damit die App offline lesbar bleibt.
+          </li>
+          <li>
+            <strong>Kleiner Oberflächenzustand:</strong> ob du die Begrüßung, den Hinweis auf die Rechtslinks und den Speicherhinweis
+            ausgeblendet hast, und der Startwert für das Erscheinungsbild.
+          </li>
+        </ul>
+        <p>
+          Diese Daten werden nicht an den Server gesendet. Sie bleiben in deinem Browser, bis du sie unter
+          <strong>Einstellungen → Daten und Info → Zurücksetzen</strong> löschst, die Websitedaten im Browser löschst oder die App
+          deinstallierst. Wenn der Browser dauerhaften Speicher erlaubt, schützt das diese Daten vor Verdrängung bei Speicherdruck; es macht
+          sie für den Betreiber nicht sichtbar.
+        </p>
+
+        <h2>3. Was der Server speichert</h2>
+        <p>
+          Der Server hält einen Cache öffentlich verfügbarer Campusinformationen: Mensa-Speisepläne, Öffnungszeiten der UB, Kinoprogramme,
+          ZHS-Sportkurse, LMU-Newsroom-Artikel, den Raumfinder-Index, den Sync-Status und den Übersetzungscache für öffentliche deutsche
+          Texte. Es gibt keine Konten, keine Profile, keine Cookies und keine Datenbank mit personenbezogenen Daten. Der Übersetzungscache
+          enthält den öffentlichen Ausgangstext und seine englische Übersetzung, keine Eingaben von dir.
+        </p>
+
+        <h2>4. Technische Verbindungsdaten</h2>
+        <p>
+          Zur Auslieferung der App und zum Schutz vor Missbrauch verarbeitet der Webserver technische Verbindungsdaten wie deine IP-Adresse,
+          den Zeitpunkt der Anfrage, den angeforderten Pfad und die Browser-Kennung. Der App-Server selbst führt kein Zugriffsprotokoll. Der
+          Hosting-Anbieter oder ein vorgeschalteter Reverse Proxy kann technische Logs führen; deren Konfiguration und Aufbewahrung liegen
+          beim Betreiber. Der Server speichert IP-Adressen nicht in seiner Datenbank und verknüpft sie nicht mit einem Nutzerprofil.
+          Raumfinder-Suchbegriffe stehen in der Seiten-URL und deiner Browser-Historie auf deinem Gerät; andere Suchfelder bleiben nur im
+          Speicher. Der Server beantwortet Suchen, protokolliert sie aber nicht.
+        </p>
+
+        <h2>5. Dritte</h2>
+        <ul>
+          <li>
+            <strong>basemap.de / BKG:</strong> Wenn du die interaktive Campus-Karte öffnest, lädt dein Browser Kartenkacheln direkt beim
+            Bundesamt für Kartographie und Geodäsie. Das BKG erhält deine IP-Adresse, die Browser-Kennung, die Kachelanfrage und die von dir
+            betrachteten Kartenkoordinaten (die den ungefähren Bereich verraten); die App setzt eine No-Referrer-Richtlinie. Der Server des
+            BKG setzt außerdem ein eigenes technisches Sicherheits-Cookie in deinem Browser. Wandelgang selbst setzt keine Cookies, und die
+            Kacheln laden erst, wenn du die Karte öffnest.
+          </li>
+          <li>
+            <strong>LMU, UniFilm und Campus-Quellen:</strong> Nachrichtenbilder und einige Programmbilder werden direkt von den jeweiligen
+            Campus-Servern geladen, die deine IP-Adresse und Browser-Kennung erhalten. Das Öffnen eines offiziellen LMU-, UB-, ZHS-, Kino-
+            oder OpenStreetMap-Links ist deine Entscheidung und führt zur Website des Dritten.
+          </li>
+          <li>
+            <strong>GWDG SAIA (optionale Übersetzung):</strong> Wenn der Betreiber einen LLM-Schlüssel konfiguriert, sendet der Server
+            öffentliche deutsche Campus-Texte (Speisepläne, Kategorien, Bibliothekshinweise, Sport, Nachrichtentitel und -teaser) zur
+            Übersetzung an den konfigurierten OpenAI-kompatiblen Endpunkt. Deine Einstellungen, dein Stundenplan, deine Noten oder andere
+            Gerätedaten werden nie gesendet. Nutzt der Betreiber einen anderen Endpunkt, erhält dieser Anbieter dieselben öffentlichen
+            Texte.
+          </li>
+          <li>
+            <strong>Campus-Quellen:</strong> Der Server ruft öffentliche Speisepläne, Öffnungszeiten, Programme, Sportangebote und
+            Nachrichten bei den jeweiligen Campus-Seiten ab. Diese Seiten sehen die IP-Adresse des Servers und eine selbst identifizierende
+            Browser-Kennung, nicht die deines Geräts.
+          </li>
+          <li>
+            <strong>Hosting-Anbieter:</strong> Der Server läuft auf einer Infrastruktur, die der Betreiber auswählt und die die technischen
+            Verbindungsdaten verarbeitet, die für den Betrieb nötig sind.
+          </li>
+        </ul>
+
+        <h2>6. Cookies und lokale Speicherung</h2>
+        <p>
+          Die App setzt keine Cookies. Sie nutzt den lokalen Speicher nur für die Funktionen, die du anforderst (Einstellungen, persönliche
+          Studiendaten, Offline-Cache und der kleine Oberflächenzustand). Nach § 25 Abs. 2 TDDDG ist das unbedingt erforderliche
+          Speicherung; deshalb wird kein Zustimmungsbanner angezeigt. Abgesehen vom technischen Sicherheits-Cookie, das der Kartenserver
+          setzt, wenn du die Karte öffnest (Abschnitt 5), gibt es keine Cookies von Dritten, keine Tracking-Pixel und keine Werbe-IDs.
+        </p>
+
+        <h2>7. Zwecke und Rechtsgrundlagen</h2>
+        <p>
+          Der Server verarbeitet technische Verbindungsdaten, um die App bereitzustellen und sicher zu betreiben (Art. 6 Abs. 1 lit. f
+          DSGVO: berechtigtes Interesse an einem kostenlosen Campus-Informationsangebot). Der lokale Speicher dient den von dir
+          angeforderten Funktionen (§ 25 Abs. 2 TDDDG). Es werden keine besonderen Kategorien personenbezogener Daten verarbeitet;
+          automatisierte Entscheidungen oder Profiling finden nicht statt.
+        </p>
+
+        <h2>8. Speicherdauer</h2>
+        <ul>
+          <li>Öffentliche Feed-Daten und der Übersetzungscache bleiben, bis sie ersetzt oder die Datenbank vom Betreiber entfernt wird.</li>
+          <li>Gerätedaten bleiben, bis du sie in den Einstellungen zurücksetzt, die Websitedaten löschst oder die App deinstallierst.</li>
+          <li>Technische Logs, falls der Hosting-Anbieter welche führt, folgen den Aufbewahrungseinstellungen des Betreibers.</li>
+        </ul>
+
+        <h2>9. Deine Rechte</h2>
+        <p>
+          Du kannst die auf deinem Gerät gespeicherten Daten in den Einstellungen einsehen und löschen sowie deinen Stundenplan und deine
+          Noten vor dem Zurücksetzen exportieren. Da der Server kein personenbezogenes Profil führt, gibt es dort in der Regel nichts
+          abzurufen oder zu löschen. Du kannst dich mit Fragen oder Anliegen an den Betreiber wenden und dich bei einer
+          Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA).
+        </p>
+
+        <h2>10. Kinder</h2>
+        <p>Die App richtet sich an Studierende und nicht an Kinder unter 16 Jahren.</p>
+
+        <h2>11. Änderungen</h2>
+        <p>
+          Wenn sich die Datenflüsse der App ändern, wird diese Erklärung aktualisiert und Version/Datum oben angepasst. Wesentliche
+          Änderungen werden im Changelog der App genannt.
+        </p>
+      </article>
+
+      <footer class="legal-footer"><a href="/imprint.html">Imprint · Impressum</a> · <a href="/">Back to the app · Zur App</a></footer>
+    </main>
+  </body>
+</html>

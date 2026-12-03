@@ -1,0 +1,5 @@
+# Left out of the public mirror (shared rule S44): agent instructions, hand-offs and audits stay in the private repository.
+AGENTS.md export-ignore
+docs/HANDOFF.md export-ignore
+docs/SECURITY.md export-ignore
+scripts/public-snapshot.names export-ignore

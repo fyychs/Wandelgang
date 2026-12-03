@@ -1,0 +1,337 @@
+/* Application stylesheet binding AMSY's roles with the app's green accent, the five-size typography scale (S27), scroll-edge fades,
+ * thin scrollbars, narrow-screen German hyphenation, and snappy motion tokens to Tailwind v4. */
+@import 'tailwindcss';
+@import './amsy.css';
+@import './lmu-theme.css';
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Keep <html> at the browser default 16px so 1rem = 16px and Tailwind's 4px grid (28/36/44px, 17rem=272px) is exact (S9). */
+  body {
+    margin: 0;
+    font-size: var(--type-body);
+    line-height: var(--type-body-line);
+  }
+
+  a {
+    color: var(--accent-text);
+  }
+
+  button,
+  input,
+  select {
+    font-family: inherit;
+  }
+
+  /* Hide native Chromium/WebKit search cancel icon so only our accessible AMSY clear button appears. */
+  input[type='search']::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  input,
+  select {
+    scroll-margin-block: 0.75rem;
+  }
+}
+
+/* Narrow screens (large system font / 200% zoom): hyphenate long German compounds without splitting titles. */
+@media (width < 360px) {
+  body {
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+  h1,
+  h2 {
+    hyphens: manual;
+    overflow-wrap: normal;
+  }
+}
+
+/* Subtle thin scrollbars on the border role */
+*,
+.overflow-y-auto,
+.overflow-x-auto {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+/* Five interface type sizes (S27) */
+@utility type-caption {
+  font-size: var(--type-caption);
+  line-height: var(--type-caption-line);
+  font-weight: var(--type-caption-weight);
+}
+
+@utility type-label {
+  font-size: var(--type-label);
+  line-height: var(--type-label-line);
+  font-weight: var(--type-label-weight);
+}
+
+@utility type-body {
+  font-size: var(--type-body);
+  line-height: var(--type-body-line);
+  font-weight: var(--type-body-weight);
+}
+
+@utility type-body-medium {
+  font-size: var(--type-body-medium);
+  line-height: var(--type-body-medium-line);
+  font-weight: var(--type-body-medium-weight);
+}
+
+@utility type-title {
+  font-size: var(--type-title);
+  line-height: var(--type-title-line);
+  font-weight: var(--type-title-weight);
+}
+
+@utility type-heading {
+  font-size: var(--type-heading);
+  line-height: var(--type-heading-line);
+  font-weight: var(--type-heading-weight);
+}
+
+@utility type-code {
+  font-family: var(--font-mono);
+  font-size: var(--type-code);
+  line-height: var(--type-code-line);
+  font-weight: var(--type-code-weight);
+}
+
+/* Touch text inputs stay at least 16px to prevent iOS viewport zoom (S27). */
+@utility type-input {
+  font-size: var(--type-content);
+  line-height: var(--type-content-line);
+  font-weight: var(--type-content-weight);
+}
+
+/* Snappy AMSY motion utilities (S26): only opacity and transform animate layout. */
+.motion-press {
+  transition-property: background-color, border-color, color, opacity;
+  transition-duration: var(--duration-fast);
+  transition-timing-function: var(--ease-enter);
+}
+
+.motion-toggle {
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: var(--duration-base);
+  transition-timing-function: var(--ease-enter);
+}
+
+.motion-row {
+  animation: wandelgang-row-in var(--duration-row-in) var(--ease-enter) both;
+}
+
+.motion-panel {
+  animation: wandelgang-panel-in var(--duration-panel) var(--ease-enter) both;
+}
+
+/* Bottom toast entrance and shorter exit (S26, S48, AMSY components/Aktualisierung): 8px vertical lift, instant under reduced motion. */
+.motion-toast-in {
+  animation: wandelgang-toast-in var(--duration-base) var(--ease-enter) both;
+}
+
+.motion-toast-out {
+  animation: wandelgang-toast-out var(--duration-fast) var(--ease-exit) both;
+}
+
+/* Tab content swap: the new panel fades and lifts in; reduced motion collapses the duration to 0 (S26). */
+.motion-tab {
+  animation: wandelgang-tab-in var(--duration-row-in) var(--ease-enter) both;
+}
+
+/* Progress fills glide to a new value instead of jumping (S26); reduced motion collapses the token to 0 ms. */
+.motion-progress {
+  transition: width var(--duration-glide) var(--ease-enter);
+}
+
+/* Fold-out content (dish upcoming dates): the row height moves instead of cutting (S26). */
+.motion-fold {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--duration-row-in) var(--ease-enter);
+}
+.motion-fold[data-open='true'] {
+  grid-template-rows: 1fr;
+}
+.motion-fold > * {
+  overflow: hidden;
+}
+
+/* A dismissed card folds away: its height, its share of the parent's 24 px gap (gap-6) and its opacity go to zero on the
+   row exit token, so the content below moves up instead of jumping (S26). With reduced motion the token is 0 ms and the
+   animation still ends, so the card is removed at once. */
+.motion-fold-out {
+  display: grid;
+  overflow: hidden;
+  animation: wandelgang-fold-out var(--duration-row-out) var(--ease-exit) both;
+}
+.motion-fold-out > * {
+  min-height: 0;
+}
+@keyframes wandelgang-fold-out {
+  from {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    margin-bottom: 0;
+  }
+  to {
+    grid-template-rows: 0fr;
+    opacity: 0;
+    margin-bottom: calc(-1 * var(--space-6));
+  }
+}
+
+/* Skeleton breathing uses the 450 ms glide token instead of Tailwind's fixed 2 s pulse. */
+.motion-skeleton {
+  animation: wandelgang-skeleton var(--duration-glide) var(--ease-enter) infinite alternate;
+}
+@keyframes wandelgang-skeleton {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes wandelgang-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wandelgang-tab-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wandelgang-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wandelgang-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wandelgang-toast-out {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* Scroll-edge fade (S26): lists scrolling beneath fixed headers/footers fade over 16px instead of cutting hard. */
+@property --scroll-fade-top {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+@property --scroll-fade-bottom {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+.scroll-fade {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    var(--text-strong) var(--scroll-fade-top),
+    var(--text-strong) calc(100% - var(--scroll-fade-bottom)),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    var(--text-strong) var(--scroll-fade-top),
+    var(--text-strong) calc(100% - var(--scroll-fade-bottom)),
+    transparent 100%
+  );
+  transition:
+    --scroll-fade-top var(--duration-base) var(--ease-enter),
+    --scroll-fade-bottom var(--duration-base) var(--ease-enter);
+}
+
+.scroll-fade-x {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    var(--text-strong) var(--scroll-fade-top),
+    var(--text-strong) calc(100% - var(--scroll-fade-bottom)),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    var(--text-strong) var(--scroll-fade-top),
+    var(--text-strong) calc(100% - var(--scroll-fade-bottom)),
+    transparent 100%
+  );
+  transition:
+    --scroll-fade-top var(--duration-base) var(--ease-enter),
+    --scroll-fade-bottom var(--duration-base) var(--ease-enter);
+}
+
+.scroll-fade[data-above='true'],
+.scroll-fade-x[data-above='true'] {
+  --scroll-fade-top: 16px;
+}
+
+.scroll-fade[data-below='true'],
+.scroll-fade-x[data-below='true'] {
+  --scroll-fade-bottom: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-fade,
+  .scroll-fade-x {
+    transition: none;
+  }
+  .motion-skeleton {
+    animation: none;
+    opacity: 0.8;
+  }
+}

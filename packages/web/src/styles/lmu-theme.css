@@ -1,0 +1,43 @@
+/* Accent override with a green that matches LMU's, on top of AMSY's shared layer (ADR 0002).
+ * The green: #00883a. Every foreground/background pair is verified >= 4.5:1 WCAG AA
+ * across Light, Dark, and Pure black modes while leaving AMSY's warm gray, status palette,
+ * typography, radii, and motion untouched. */
+
+[data-app='lmu'] {
+  --lmu: #00883a;
+  --accent: var(--lmu);
+  --accent-hover: #007531;
+  --accent-active: #006128;
+  --on-accent: var(--gray-0);
+  --accent-text: #006b2d;
+  --accent-ui: var(--lmu);
+  --accent-subtle: #ebf7ef;
+  --accent-muted: #d1eedb;
+  --accent-border: #7fd09e;
+}
+
+[data-app='lmu'][data-theme='dark'] {
+  --accent: #52d687;
+  --accent-hover: #6de09b;
+  --accent-active: #8ae8b0;
+  --on-accent: var(--gray-900);
+  --accent-text: #52d687;
+  --accent-ui: #52d687;
+  --accent-subtle: #0c2918;
+  --accent-muted: #143d24;
+  --accent-border: #256e43;
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-app='lmu']:not([data-theme='light']) {
+    --accent: #52d687;
+    --accent-hover: #6de09b;
+    --accent-active: #8ae8b0;
+    --on-accent: var(--gray-900);
+    --accent-text: #52d687;
+    --accent-ui: #52d687;
+    --accent-subtle: #0c2918;
+    --accent-muted: #143d24;
+    --accent-border: #256e43;
+  }
+}

@@ -1,0 +1,53 @@
+# Wandelgang on a server at home that the internet reaches only through a VPS (docs/HOSTING.md, "A server at home
+# behind a VPS"). Installed as /opt/wandelgang/compose.yml next to its .env; the server builds nothing and holds no
+# source: scripts/deploy-home.mjs builds the image elsewhere, loads it there and sets WANDELGANG_IMAGE in the .env.
+#
+# The reverse proxy runs in another compose project and reaches this service as wandelgang:3000 over its internal
+# network, named in EDGE_NETWORK. The feeds go out through this project's own default network, never through the edge.
+
+name: wandelgang
+
+services:
+  wandelgang:
+    image: ${WANDELGANG_IMAGE:?WANDELGANG_IMAGE is set by scripts/deploy-home.mjs}
+    pull_policy: never
+    restart: unless-stopped
+    user: '1001:1001'
+    # IMPRINT_* (required), optional LLM_API_KEY and SYNC_ADMIN_TOKEN: the .env next to this file, 0600 (.env.example)
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3000
+      # Exactly one proxy in front: Caddy, which takes the client's address from the VPS's PROXY protocol
+      TRUST_PROXY: 1
+      DATABASE_PATH: /app/data/wandelgang.db
+    volumes:
+      - wandelgang-data:/app/data
+    networks:
+      - default
+      - edge
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+    pids_limit: 128
+    healthcheck:
+      test: ['CMD', 'node', '-e', "fetch('http://127.0.0.1:3000/api/health').then((r)=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+      start_interval: 2s
+
+networks:
+  edge:
+    external: true
+    name: ${EDGE_NETWORK:?EDGE_NETWORK names the reverse proxy's internal network}
+
+volumes:
+  wandelgang-data:

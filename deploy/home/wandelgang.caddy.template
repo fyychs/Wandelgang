@@ -1,0 +1,36 @@
+# Wandelgang's site on a Caddy that serves several apps behind a VPS (deploy/home/compose.yml; docs/HOSTING.md,
+# "A server at home behind a VPS"). Installed into that Caddy's sites folder with the real name in place of
+# wandelgang.example.org. The proxy's global options apply to it: the PROXY protocol only from the VPS, the masked
+# error log, no access log. The snippet from_vps (421 for a VPS connection without a client address) comes from the
+# proxy's own Caddyfile. Until the name is live, `tls internal` in place of the tls block lets it be tried from inside.
+wandelgang.example.org {
+	tls {
+		issuer acme {
+			disable_http_challenge
+		}
+	}
+
+	import from_vps
+
+	# Wandelgang only reads (GET, HEAD); POST is the admin-only feed refresh, whose body the app caps at 64 KB
+	@not_allowed not method GET HEAD POST
+	header @not_allowed Allow "GET, HEAD, POST"
+	respond @not_allowed 405
+	@post_elsewhere {
+		method POST
+		not path /api/sync/refresh
+	}
+	respond @post_elsewhere 405
+	request_body {
+		max_size 64KB
+	}
+
+	# Wandelgang sets its own Content-Security-Policy, HSTS, nosniff and its Permissions-Policy (no camera, microphone
+	# or geolocation)
+	reverse_proxy wandelgang:3000
+
+	header {
+		-Server
+		Referrer-Policy "no-referrer"
+	}
+}

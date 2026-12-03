@@ -1,0 +1,11 @@
+<!-- Rendered from packages/web/public/icon.svg by scripts/generate-icons.py: the master rounded at 25 %. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><g><defs><clipPath id="shape"><rect width="512" height="512" rx="128.0" ry="128.0" /></clipPath></defs><g clip-path="url(#shape)"><rect id="tile" width="512" height="512" fill="#00883a" />
+  <g id="glyph" fill="#ffffff" transform="translate(256 256) scale(8.7771) translate(-32 -31.69)">
+    <path d="M32 10 L51 25 H13 Z" />
+    <rect x="15" y="27" width="34" height="4" />
+    <rect x="20" y="33" width="4" height="13" />
+    <rect x="30" y="33" width="4" height="13" />
+    <rect x="40" y="33" width="4" height="13" />
+    <rect x="15" y="47" width="34" height="5" />
+  </g>
+</g></g></svg>

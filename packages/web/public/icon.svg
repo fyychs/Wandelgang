@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Master app icon (shared rule S49, AMSY 1.4.1 components/App-Icon): scripts/generate-icons.py renders every
+       size and the maskable variant from this file. The tile fills the whole 512 x 512 square in a green that matches LMU's
+       (#00883a, ADR 0002) with no corner radius of its own: web surfaces apply a 25 % radius, browsers receive the
+       pre-rounded favicon and "any" icons, iOS rounds the opaque apple-touch-icon, and launchers mask the maskable
+       icons (glyph scaled into the 80 % central safe circle). On the tile the neoclassical campus portico takes
+       72 % of the edge in on-accent white (#ffffff, 4.53:1 contrast) and is optically centered at (32, 31.69) in the
+       64-unit drawing, halfway between its bounding-box center and center of weight. -->
+  <rect id="tile" width="512" height="512" fill="#00883a" />
+  <g id="glyph" fill="#ffffff" transform="translate(256 256) scale(8.7771) translate(-32 -31.69)">
+    <path d="M32 10 L51 25 H13 Z" />
+    <rect x="15" y="27" width="34" height="4" />
+    <rect x="20" y="33" width="4" height="13" />
+    <rect x="30" y="33" width="4" height="13" />
+    <rect x="40" y="33" width="4" height="13" />
+    <rect x="15" y="47" width="34" height="5" />
+  </g>
+</svg>
