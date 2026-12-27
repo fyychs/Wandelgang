@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "canteens": [
+    {
+      "id": "mensa-leopoldstr",
+      "name": "Mensa Leopoldstraße",
+      "type": "mensa",
+      "area": "Schwabing / Stammgelände",
+      "address": "Leopoldstr. 13a, 80802 München",
+      "coordinates": { "latitude": 48.15632, "longitude": 11.58251 },
+      "urlId": 411,
+      "openingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stubistro-schellingstr",
+      "name": "StuBistro Schellingstraße",
+      "type": "stubistro",
+      "area": "Stammgelände",
+      "address": "Schellingstr. 3, 80799 München",
+      "coordinates": { "latitude": 48.1492, "longitude": 11.57923 },
+      "urlId": 416,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stubistro-adalbertstr",
+      "name": "StuBistro Adalbertstraße",
+      "type": "stubistro",
+      "area": "Stammgelände",
+      "address": "Adalbertstr. 5, 80799 München",
+      "coordinates": { "latitude": 48.15168, "longitude": 11.57969 },
+      "urlId": 452,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stubistro-oettingenstr",
+      "name": "StuBistro Oettingenstraße",
+      "type": "stubistro",
+      "area": "Englischer Garten",
+      "address": "Oettingenstr. 67, 80538 München",
+      "coordinates": { "latitude": 48.14991, "longitude": 11.59433 },
+      "urlId": 424,
+      "openingHours": [
+        { "day": "mon", "start": "10:00", "end": "15:30" },
+        { "day": "tue", "start": "10:00", "end": "15:30" },
+        { "day": "wed", "start": "10:00", "end": "15:30" },
+        { "day": "thu", "start": "10:00", "end": "15:30" },
+        { "day": "fri", "start": "10:00", "end": "14:30" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "13:30" }
+      ]
+    },
+    {
+      "id": "stubistro-akademiestr",
+      "name": "StuBistro Akademiestraße",
+      "type": "stubistro",
+      "area": "Stammgelände",
+      "address": "Akademiestr. 2–4, 80799 München",
+      "coordinates": { "latitude": 48.1531, "longitude": 11.58027 },
+      "urlId": 455,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stubistro-goethestr",
+      "name": "StuBistro Goethestraße",
+      "type": "stubistro",
+      "area": "Klinikum Innenstadt",
+      "address": "Goethestr. 70, 80336 München",
+      "coordinates": { "latitude": 48.13136, "longitude": 11.55817 },
+      "urlId": 418,
+      "openingHours": [
+        { "day": "mon", "start": "08:30", "end": "15:00" },
+        { "day": "tue", "start": "08:30", "end": "15:00" },
+        { "day": "wed", "start": "08:30", "end": "15:00" },
+        { "day": "thu", "start": "08:30", "end": "15:00" },
+        { "day": "fri", "start": "08:30", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "mensa-martinsried",
+      "name": "Mensa Martinsried",
+      "type": "mensa",
+      "area": "HighTechCampus Martinsried",
+      "address": "Großhaderner Str. 6, 82152 Planegg-Martinsried",
+      "coordinates": { "latitude": 48.10988, "longitude": 11.45997 },
+      "urlId": 412,
+      "openingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stubistro-martinsried",
+      "name": "StuBistro Martinsried",
+      "type": "stubistro",
+      "area": "HighTechCampus Martinsried",
+      "address": "Großhaderner Str. 9a, 82152 Planegg-Martinsried",
+      "coordinates": { "latitude": 48.10997, "longitude": 11.45848 },
+      "urlId": 415,
+      "openingHours": [
+        { "day": "mon", "start": "08:30", "end": "15:00" },
+        { "day": "tue", "start": "08:30", "end": "15:00" },
+        { "day": "wed", "start": "08:30", "end": "15:00" },
+        { "day": "thu", "start": "08:30", "end": "15:00" },
+        { "day": "fri", "start": "08:30", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stubistro-butenandtstr",
+      "name": "StuBistro Butenandtstraße",
+      "type": "stubistro",
+      "area": "Großhadern / Chemie & Pharmazie",
+      "address": "Butenandtstr. 13, Gebäude F, 81377 München",
+      "coordinates": { "latitude": 48.11364, "longitude": 11.46646 },
+      "urlId": 414,
+      "openingHours": [
+        { "day": "mon", "start": "08:30", "end": "15:00" },
+        { "day": "tue", "start": "08:30", "end": "15:00" },
+        { "day": "wed", "start": "08:30", "end": "15:00" },
+        { "day": "thu", "start": "08:30", "end": "15:00" },
+        { "day": "fri", "start": "08:30", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stucafe-leopoldstr",
+      "name": "StuCafé Leopoldstraße",
+      "type": "stucafe",
+      "area": "Schwabing / Stammgelände",
+      "address": "Leopoldstr. 13a, 80802 München",
+      "coordinates": { "latitude": 48.15658, "longitude": 11.58193 },
+      "urlId": 511,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stubistro-oberschleissheim",
+      "name": "StuBistro Oberschleißheim",
+      "type": "stubistro",
+      "area": "Veterinärmedizin Oberschleißheim",
+      "address": "Sonnenstr. 16, 85764 Oberschleißheim",
+      "coordinates": { "latitude": 48.25086, "longitude": 11.55422 },
+      "urlId": 419,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "14:30" },
+        { "day": "tue", "start": "09:00", "end": "14:30" },
+        { "day": "wed", "start": "09:00", "end": "14:30" },
+        { "day": "thu", "start": "09:00", "end": "14:30" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:00" },
+        { "day": "tue", "start": "11:00", "end": "14:00" },
+        { "day": "wed", "start": "11:00", "end": "14:00" },
+        { "day": "thu", "start": "11:00", "end": "14:00" },
+        { "day": "fri", "start": "11:00", "end": "13:30" }
+      ]
+    },
+    {
+      "id": "stubistro-olympiacampus",
+      "name": "StuBistro am Olympiacampus",
+      "type": "stubistro",
+      "area": "Olympiapark / ZHS",
+      "address": "Am Olympiacampus 11, 80809 München",
+      "coordinates": { "latitude": 48.17992, "longitude": 11.54475 },
+      "urlId": 425,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "espressobar-ludwigstr",
+      "name": "Espressobar Ludwigstraße",
+      "type": "espressobar",
+      "area": "Stammgelände",
+      "address": "Ludwigstr. 28, 80539 München",
+      "coordinates": { "latitude": 48.15094, "longitude": 11.58276 },
+      "urlId": null,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "18:00" },
+        { "day": "tue", "start": "09:00", "end": "18:00" },
+        { "day": "wed", "start": "09:00", "end": "18:00" },
+        { "day": "thu", "start": "09:00", "end": "18:00" },
+        { "day": "fri", "start": "09:00", "end": "16:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "mensa-arcisstr",
+      "name": "Mensa Arcisstraße",
+      "type": "mensa",
+      "area": "Maxvorstadt / TUM",
+      "address": "Arcisstr. 17, 80333 München",
+      "coordinates": { "latitude": 48.14737, "longitude": 11.56702 },
+      "urlId": 421,
+      "openingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stubistro-arcisstr",
+      "name": "StuBistro Arcisstraße",
+      "type": "stubistro",
+      "area": "Maxvorstadt / TUM",
+      "address": "Arcisstr. 21, 80333 München",
+      "coordinates": { "latitude": 48.14975, "longitude": 11.56789 },
+      "urlId": 450,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stucafe-arcisstr",
+      "name": "StuCafé Arcisstraße",
+      "type": "stucafe",
+      "area": "Maxvorstadt / TUM",
+      "address": "Arcisstr. 17, 80333 München",
+      "coordinates": { "latitude": 48.1474, "longitude": 11.5671 },
+      "urlId": 522,
+      "openingHours": [
+        { "day": "mon", "start": "08:30", "end": "15:00" },
+        { "day": "tue", "start": "08:30", "end": "15:00" },
+        { "day": "wed", "start": "08:30", "end": "15:00" },
+        { "day": "thu", "start": "08:30", "end": "15:00" },
+        { "day": "fri", "start": "08:30", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "stubistro-eichinger-platz",
+      "name": "StuBistro Bernd-Eichinger-Platz",
+      "type": "stubistro",
+      "area": "Maxvorstadt / HFF",
+      "address": "Bernd-Eichinger-Platz 1, 80333 München",
+      "coordinates": { "latitude": 48.14893, "longitude": 11.56817 },
+      "urlId": 451,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "stubistro-karlstr",
+      "name": "StuBistro Karlstraße",
+      "type": "stubistro",
+      "area": "Maxvorstadt / HM",
+      "address": "Karlstr. 6, 80333 München",
+      "coordinates": { "latitude": 48.14265, "longitude": 11.56852 },
+      "urlId": 453,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "mensa-lothstr",
+      "name": "Mensa Lothstraße",
+      "type": "mensa",
+      "area": "Maxvorstadt / HM",
+      "address": "Lothstr. 13d, 80335 München",
+      "coordinates": { "latitude": 48.15395, "longitude": 11.55243 },
+      "urlId": 431,
+      "openingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stucafe-lothstr",
+      "name": "StuCafé Lothstraße",
+      "type": "stucafe",
+      "area": "Maxvorstadt / HM",
+      "address": "Lothstr. 34, 80335 München",
+      "coordinates": { "latitude": 48.15442, "longitude": 11.55421 },
+      "urlId": 533,
+      "openingHours": [
+        { "day": "mon", "start": "08:30", "end": "15:00" },
+        { "day": "tue", "start": "08:30", "end": "15:00" },
+        { "day": "wed", "start": "08:30", "end": "15:00" },
+        { "day": "thu", "start": "08:30", "end": "15:00" },
+        { "day": "fri", "start": "08:30", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "mensa-pasing",
+      "name": "Mensa Pasing",
+      "type": "mensa",
+      "area": "Pasing / HM",
+      "address": "Am Stadtpark 20, 81243 München",
+      "coordinates": { "latitude": 48.14155, "longitude": 11.45114 },
+      "urlId": 432,
+      "openingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "mensa-garching",
+      "name": "Mensa Garching",
+      "type": "mensa",
+      "area": "Garching Forschungszentrum",
+      "address": "Lichtenbergstr. 2, 85748 Garching",
+      "coordinates": { "latitude": 48.26799, "longitude": 11.67131 },
+      "urlId": 422,
+      "openingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ],
+      "servingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ]
+    },
+    {
+      "id": "stubistro-garching-boltzmann15",
+      "name": "StuBistro Garching Boltzmannstr. 15",
+      "type": "stubistro",
+      "area": "Garching Forschungszentrum",
+      "address": "Boltzmannstr. 15, 85748 Garching",
+      "coordinates": { "latitude": 48.2654, "longitude": 11.6684 },
+      "urlId": 457,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "stubistro-garching-boltzmann19",
+      "name": "StuBistro Garching Boltzmannstr. 19",
+      "type": "stubistro",
+      "area": "Garching Forschungszentrum",
+      "address": "Boltzmannstr. 19, 85748 Garching",
+      "coordinates": { "latitude": 48.2662, "longitude": 11.6691 },
+      "urlId": 426,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "mensa-weihenstephan",
+      "name": "Mensa Weihenstephan",
+      "type": "mensa",
+      "area": "Freising / Weihenstephan",
+      "address": "Maximus-von-Imhof-Forum 5, 85354 Freising",
+      "coordinates": { "latitude": 48.39972, "longitude": 11.72357 },
+      "urlId": 423,
+      "openingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "stubistro-weihenstephan-maximus",
+      "name": "StuBistro Weihenstephan-Maximus",
+      "type": "stubistro",
+      "area": "Freising / Weihenstephan",
+      "address": "Maximus-von-Imhof-Forum 5, 85354 Freising",
+      "coordinates": { "latitude": 48.3999, "longitude": 11.7238 },
+      "urlId": 454,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "stubistro-weihenstephan-akademie",
+      "name": "StuBistro Weihenstephan-Akademie",
+      "type": "stubistro",
+      "area": "Freising / Weihenstephan",
+      "address": "Alte Akademie 1, 85354 Freising",
+      "coordinates": { "latitude": 48.3959, "longitude": 11.7294 },
+      "urlId": 456,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "15:00" },
+        { "day": "tue", "start": "09:00", "end": "15:00" },
+        { "day": "wed", "start": "09:00", "end": "15:00" },
+        { "day": "thu", "start": "09:00", "end": "15:00" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "mensa-ottobrunn",
+      "name": "Mensa Ottobrunn-Taufkirchen",
+      "type": "mensa",
+      "area": "Ottobrunn / Taufkirchen",
+      "address": "Willy-Messerschmitt-Str. 1, 82024 Taufkirchen",
+      "coordinates": { "latitude": 48.0521, "longitude": 11.6462 },
+      "urlId": 433,
+      "openingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "mensa-rosenheim",
+      "name": "Mensa Rosenheim",
+      "type": "mensa",
+      "area": "Rosenheim",
+      "address": "Hochschulstr. 1, 83024 Rosenheim",
+      "coordinates": { "latitude": 47.8673, "longitude": 12.1077 },
+      "urlId": 441,
+      "openingHours": [
+        { "day": "mon", "start": "11:00", "end": "14:30" },
+        { "day": "tue", "start": "11:00", "end": "14:30" },
+        { "day": "wed", "start": "11:00", "end": "14:30" },
+        { "day": "thu", "start": "11:00", "end": "14:30" },
+        { "day": "fri", "start": "11:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "stubistro-benediktbeuern",
+      "name": "StuBistro Benediktbeuern",
+      "type": "stubistro",
+      "area": "Benediktbeuern",
+      "address": "Don-Bosco-Str. 1, 83671 Benediktbeuern",
+      "coordinates": { "latitude": 47.7076, "longitude": 11.3992 },
+      "urlId": 417,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "14:30" },
+        { "day": "tue", "start": "09:00", "end": "14:30" },
+        { "day": "wed", "start": "09:00", "end": "14:30" },
+        { "day": "thu", "start": "09:00", "end": "14:30" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "stubistro-burghausen",
+      "name": "StuBistro Burghausen",
+      "type": "stubistro",
+      "area": "Burghausen",
+      "address": "Marktler Str. 48, 84489 Burghausen",
+      "coordinates": { "latitude": 48.1753, "longitude": 12.8339 },
+      "urlId": 442,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "14:30" },
+        { "day": "tue", "start": "09:00", "end": "14:30" },
+        { "day": "wed", "start": "09:00", "end": "14:30" },
+        { "day": "thu", "start": "09:00", "end": "14:30" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    },
+    {
+      "id": "stubistro-muehldorf",
+      "name": "StuBistro Mühldorf",
+      "type": "stubistro",
+      "area": "Mühldorf am Inn",
+      "address": "Am Industriepark 33, 84453 Mühldorf am Inn",
+      "coordinates": { "latitude": 48.2489, "longitude": 12.5236 },
+      "urlId": 427,
+      "openingHours": [
+        { "day": "mon", "start": "09:00", "end": "14:30" },
+        { "day": "tue", "start": "09:00", "end": "14:30" },
+        { "day": "wed", "start": "09:00", "end": "14:30" },
+        { "day": "thu", "start": "09:00", "end": "14:30" },
+        { "day": "fri", "start": "09:00", "end": "14:00" }
+      ],
+      "servingHours": []
+    }
+  ]
+}

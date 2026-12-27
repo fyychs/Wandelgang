@@ -1,0 +1,61 @@
+# Wandelgang on a server at home that the internet reaches only through a VPS (docs/HOSTING.md, "A server at home
+# behind a VPS"). Installed as /opt/wandelgang/compose.yml next to its .env; the server builds nothing and holds no
+# source: scripts/deploy-home.mjs builds the image elsewhere, loads it there and sets WANDELGANG_IMAGE in the .env.
+#
+# The reverse proxy runs in another compose project and reaches this service as wandelgang-1:3000 to wandelgang-8:3000
+# (and as wandelgang:3000) over its internal network, named in EDGE_NETWORK. The feeds go out through this project's own default network, never through the edge.
+
+name: wandelgang
+
+services:
+  wandelgang:
+    image: ${WANDELGANG_IMAGE:?WANDELGANG_IMAGE is set by scripts/deploy-home.mjs}
+    pull_policy: never
+    restart: unless-stopped
+    user: '1001:1001'
+    # IMPRINT_* (required), optional LLM_API_KEY and SYNC_ADMIN_TOKEN: the .env next to this file, 0600 (.env.example)
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3000
+      # Exactly one proxy in front: Caddy, which takes the client's address from the VPS's PROXY protocol
+      TRUST_PROXY: 1
+      DATABASE_PATH: /app/data/wandelgang.db
+    volumes:
+      - wandelgang-data:/app/data
+    networks:
+      default:
+      edge:
+        # Eight names for the reverse proxy, which gives every client address one of them (wandelgang.caddy.template)
+        aliases: [wandelgang-1, wandelgang-2, wandelgang-3, wandelgang-4, wandelgang-5, wandelgang-6, wandelgang-7, wandelgang-8]
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    # An answer its client does not read waits in the socket's send buffer, on this container's account; the kernel's
+    # default lets one grow to 4 MB (packages/server/src/slowClients.ts)
+    sysctls:
+      net.ipv4.tcp_wmem: '4096 16384 65536'
+    mem_limit: 256m
+    pids_limit: 128
+    healthcheck:
+      test: ['CMD', 'node', '-e', "fetch('http://127.0.0.1:3000/api/health').then((r)=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+      start_interval: 2s
+
+networks:
+  # The project's own network, as without the entry; named here because the service lists its networks with options
+  default: {}
+  edge:
+    external: true
+    name: ${EDGE_NETWORK:?EDGE_NETWORK names the reverse proxy's internal network}
+
+volumes:
+  wandelgang-data:

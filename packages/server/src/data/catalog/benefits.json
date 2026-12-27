@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "benefits": [
+    {
+      "id": "mvg-ticket",
+      "category": "transport",
+      "title": { "en": "MVG Ermäßigungsticket", "de": "MVG Ermäßigungsticket" },
+      "description": { "en": "Discounted Deutschlandticket for students in Bavaria", "de": "Ermäßigtes Deutschlandticket für Studierende in Bayern" },
+      "url": "https://www.mvg.de/abos-tickets/abos/ermaessigungsticket.html"
+    },
+    {
+      "id": "mvg-rad",
+      "category": "transport",
+      "title": { "en": "MVG Rad Student Tariff", "de": "MVG Rad Studierendentarif" },
+      "description": { "en": "Reduced bike-sharing rates across Munich with campus email", "de": "Vergünstigtes Bikesharing in München für Studierende" },
+      "url": "https://www.mvg.de/services/mvg-rad.html"
+    },
+    {
+      "id": "pressreader",
+      "category": "media",
+      "title": { "en": "UB PressReader", "de": "UB PressReader" },
+      "description": { "en": "Free digital access to international newspapers and magazines via UB login", "de": "Kostenloser Zugang zu internationalen Zeitungen und Magazinen über die UB" },
+      "url": "https://emedien.ub.uni-muenchen.de/login?url=https://www.pressreader.com/"
+    },
+    {
+      "id": "faz-sz-ub",
+      "category": "media",
+      "title": { "en": "UB E-Journals & Databases", "de": "UB E-Medien & Fachdatenbanken" },
+      "description": { "en": "Free campus access to academic papers, Statista, Juris, and Beck-Online", "de": "Kostenloser Zugriff auf Fachzeitschriften, Statista, Juris und Beck-Online" },
+      "url": "https://www.ub.lmu.de/de/recherchieren/datenbanken/"
+    },
+    {
+      "id": "philharmoniker",
+      "category": "culture",
+      "title": { "en": "Munich Philharmonic", "de": "Münchner Philharmoniker" },
+      "description": { "en": "Reduced concert tickets for students under 28", "de": "Ermäßigte Konzertkarten für Studierende unter 28 Jahren" },
+      "url": "https://www.mphil.de/"
+    },
+    {
+      "id": "staatsoper",
+      "category": "culture",
+      "title": { "en": "Bavarian State Opera", "de": "Bayerische Staatsoper" },
+      "description": { "en": "Discounted student tickets for opera and ballet performances", "de": "Ermäßigte Studierendentickets für Oper und Ballett" },
+      "url": "https://www.staatsoper.de/"
+    },
+    {
+      "id": "gaertnerplatz",
+      "category": "culture",
+      "title": { "en": "Gärtnerplatztheater", "de": "Gärtnerplatztheater" },
+      "description": { "en": "Student ticket offers and evening box-office discounts", "de": "Angebote für Studierende und Abendkasse-Ermäßigung" },
+      "url": "https://www.gaertnerplatztheater.de/de/seiten/angebote-fuer-studierende.html"
+    },
+    {
+      "id": "pinakotheken",
+      "category": "culture",
+      "title": { "en": "Pinakotheken 1 EUR Sunday", "de": "Pinakotheken 1-Euro-Sonntag" },
+      "description": { "en": "Admission to Alte, Neue, and Moderne Pinakothek for 1 EUR on Sundays", "de": "Sonntags für 1 Euro in Alte Pinakothek, Pinakothek der Moderne und Museum Brandhorst" },
+      "url": "https://www.pinakothek.de/"
+    },
+    {
+      "id": "kammerspiele",
+      "category": "culture",
+      "title": { "en": "Münchner Kammerspiele", "de": "Münchner Kammerspiele" },
+      "description": { "en": "Discounted student theater tickets and rush seats", "de": "Ermäßigte Theaterkarten für Studierende" },
+      "url": "https://www.muenchner-kammerspiele.de/"
+    },
+    {
+      "id": "github-education",
+      "category": "software",
+      "title": { "en": "GitHub Education", "de": "GitHub Education" },
+      "description": { "en": "Student Developer Pack with cloud credits and developer tools", "de": "Student Developer Pack mit Entwicklerwerkzeugen und Guthaben" },
+      "url": "https://github.com/education"
+    },
+    {
+      "id": "jetbrains",
+      "category": "software",
+      "title": { "en": "JetBrains Educational Pack", "de": "JetBrains Bildungspaket" },
+      "description": { "en": "Free academic licenses for JetBrains IDEs with your campus email", "de": "Kostenlose akademische Lizenzen für JetBrains-IDEs mit Campus-E-Mail" },
+      "url": "https://www.jetbrains.com/student/"
+    },
+    {
+      "id": "lmu-software",
+      "category": "software",
+      "title": { "en": "LMU Campus Software (LRZ)", "de": "LMU-Campuslizenzen (LRZ)" },
+      "description": { "en": "Free or discounted MATLAB, SPSS, Citavi, Overleaf, and LaTeX tools", "de": "Kostenlose oder ermäßigte Lizenzen für MATLAB, SPSS, Citavi und mehr" },
+      "url": "https://www.lmu.de/de/workspace-fuer-studierende/it-services/"
+    },
+    {
+      "id": "zhs-basic",
+      "category": "sports",
+      "title": { "en": "ZHS Basic Ticket", "de": "ZHS-Basis-Ticket" },
+      "description": { "en": "Low-cost semester sports pass for Munich universities", "de": "Günstiger Semester-Sportpass für alle Münchner Hochschulen" },
+      "url": "https://www.zhs-muenchen.de/"
+    },
+    {
+      "id": "deutsches-museum",
+      "category": "culture",
+      "title": { "en": "Deutsches Museum", "de": "Deutsches Museum" },
+      "description": { "en": "Reduced student admission with LMUcard", "de": "Ermäßigter Eintritt für Studierende mit LMUcard" },
+      "url": "https://www.deutsches-museum.de/"
+    }
+  ]
+}

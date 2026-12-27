@@ -1,0 +1,154 @@
+/*
+ * AMSY legal page: the imprint and the privacy policy of every app (components/Rechtstexte). Load it after amsy.css:
+ * every color, size and space below is one of AMSY's roles, so the page follows the app's main color (data-app), Light,
+ * Dark and Pure black (data-theme, data-black) without a value of its own. English comes first and German below, each
+ * in its own frame; the page is a document, so its running text is `content` (16/24) and its headings stay within the
+ * five interface sizes (S27).
+ */
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--type-content);
+  line-height: var(--type-content-line);
+  overflow-wrap: break-word;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.legal {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: calc(var(--space-6) + var(--space-2)) var(--space-4) calc(var(--space-6) * 2 + var(--space-4));
+}
+
+/* The app's icon and name, a link back to the app; .legal in front outranks `.legal a` below, so the name stays in
+   text-strong */
+.legal-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+.legal-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-group);
+}
+.legal .legal-header a {
+  color: var(--text-strong);
+  font-size: var(--type-title);
+  line-height: var(--type-title-line);
+  font-weight: var(--type-title-weight);
+  text-decoration: none;
+}
+.legal .legal-header a:hover {
+  text-decoration: underline;
+}
+
+/* English · Deutsch: jumps to the two frames */
+.legal-languages {
+  display: flex;
+  gap: var(--space-4);
+  margin: 0 0 var(--space-4);
+  font-size: var(--type-body);
+  line-height: var(--type-body-line);
+}
+
+/* One frame per language */
+.legal article {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  padding: var(--space-6);
+}
+.legal article + article {
+  margin-top: var(--space-6);
+}
+.legal article[lang="de"] {
+  hyphens: auto;
+}
+@media (min-width: 40rem) {
+  .legal article {
+    padding: calc(var(--space-6) + var(--space-2));
+  }
+}
+
+.legal h1 {
+  margin: 0 0 var(--space-1);
+  color: var(--text-strong);
+  font-size: var(--type-heading);
+  line-height: var(--type-heading-line);
+  font-weight: var(--type-heading-weight);
+}
+.legal h2 {
+  margin: calc(var(--space-6) + var(--space-2)) 0 var(--space-2);
+  color: var(--text-strong);
+  font-size: var(--type-title);
+  line-height: var(--type-title-line);
+  font-weight: var(--type-title-weight);
+}
+.legal h3 {
+  margin: var(--space-4) 0 var(--space-1);
+  color: var(--text-strong);
+  font-size: var(--type-body);
+  line-height: var(--type-body-line);
+  font-weight: 600;
+}
+
+/* "Version 1.2 · Effective 1 December 2026" under the title */
+.legal-meta {
+  margin: 0 0 var(--space-6);
+  color: var(--text-muted);
+  font-size: var(--type-label);
+  line-height: var(--type-label-line);
+}
+
+.legal p,
+.legal ul,
+.legal ol {
+  margin: var(--space-2) 0;
+}
+.legal ul,
+.legal ol {
+  padding-left: calc(var(--space-4) + var(--space-1));
+}
+.legal li {
+  margin: var(--space-1) 0;
+}
+.legal strong {
+  color: var(--text-strong);
+}
+.legal a {
+  color: var(--accent-text);
+}
+.legal address {
+  font-style: normal;
+}
+
+/* "At a glance": the policy in two or three sentences, before the first section */
+.legal-note {
+  margin: var(--space-4) 0;
+  padding: var(--space-3) var(--space-4);
+  border-left: 3px solid var(--accent-ui);
+  border-radius: var(--space-1);
+  background: var(--bg);
+  font-size: var(--type-body);
+  line-height: var(--type-body-line);
+}
+
+.legal-footer {
+  margin-top: var(--space-6);
+  color: var(--text-muted);
+  font-size: var(--type-label);
+  line-height: var(--type-label-line);
+}
+.legal-footer a {
+  color: var(--text-muted);
+}

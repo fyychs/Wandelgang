@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "links": [
+    {
+      "id": "moodle",
+      "category": "study",
+      "title": { "en": "Moodle", "de": "Moodle" },
+      "description": { "en": "Courses, lecture slides, and submissions", "de": "Kurse, Vorlesungsunterlagen und Abgaben" },
+      "url": "https://moodle.lmu.de/my/",
+      "facultyIds": []
+    },
+    {
+      "id": "lsf",
+      "category": "study",
+      "title": { "en": "LSF", "de": "LSF" },
+      "description": { "en": "Course catalog, schedules, and exam registration", "de": "Vorlesungsverzeichnis, Stundenplan und Prüfungen" },
+      "url": "https://lsf.verwaltung.uni-muenchen.de/",
+      "facultyIds": []
+    },
+    {
+      "id": "anny",
+      "category": "campus",
+      "title": { "en": "Anny seat booking", "de": "Anny Platzbuchung" },
+      "description": { "en": "Reserve study desks and group rooms in UB libraries", "de": "Leseplätze und Gruppenräume in UB-Bibliotheken buchen" },
+      "url": "https://auth.anny.eu/start-session?entityId=https://lmuidp.lrz.de/idp/shibboleth",
+      "facultyIds": []
+    },
+    {
+      "id": "ub-catalog",
+      "category": "study",
+      "title": { "en": "UB Catalog", "de": "UB-Katalog" },
+      "description": { "en": "Search books, journals, and e-media across LMU libraries", "de": "Bücher, Zeitschriften und E-Medien der UB suchen" },
+      "url": "https://opac.ub.uni-muenchen.de/",
+      "facultyIds": []
+    },
+    {
+      "id": "study-admin",
+      "category": "admin",
+      "title": { "en": "Study administration", "de": "Verwaltung Studium" },
+      "description": { "en": "Enrollment certificates, semester fee, and re-registration", "de": "Studienbescheinigung, Beitragskonto und Rückmeldung" },
+      "url": "https://qissos.verwaltung.uni-muenchen.de/qisserversos/",
+      "facultyIds": []
+    },
+    {
+      "id": "webmail",
+      "category": "admin",
+      "title": { "en": "LMU Webmail", "de": "LMU Webmail" },
+      "description": { "en": "Campus mailbox via LRZ login", "de": "Campus-Postfach über den LRZ-Login" },
+      "url": "https://webmail.lrz.de/",
+      "facultyIds": []
+    },
+    {
+      "id": "user-account",
+      "category": "admin",
+      "title": { "en": "LMU User Account", "de": "LMU-Benutzerkonto" },
+      "description": { "en": "LMUcard, LRZ ID, Eduroam, and password settings", "de": "LMUcard, LRZ-Kennung, Eduroam und Passwort" },
+      "url": "https://www.portal.uni-muenchen.de/benutzerkonto/#!/",
+      "facultyIds": []
+    },
+    {
+      "id": "roomfinder-official",
+      "category": "campus",
+      "title": { "en": "LMU Roomfinder", "de": "LMU Raumfinder" },
+      "description": { "en": "Official floor plans and campus map of LMU", "de": "Offizielle Lagepläne und Grundrisse der LMU" },
+      "url": "https://www.lmu.de/raumfinder/",
+      "facultyIds": []
+    },
+    {
+      "id": "exchange",
+      "category": "study",
+      "title": { "en": "LMU Exchange", "de": "LMU Exchange" },
+      "description": { "en": "International study abroad programs", "de": "Austauschprogramme und Auslandsstudium" },
+      "url": "https://www.lmu.de/de/workspace-fuer-studierende/auslandserfahrung-sammeln/auslandsstudium/lmuexchange/index.html",
+      "facultyIds": []
+    },
+    {
+      "id": "pags",
+      "category": "admin",
+      "title": { "en": "Examination Office (PAGS)", "de": "Prüfungsamt Geistes- & Sozialwissenschaften (PAGS)" },
+      "description": { "en": "Exam rules, forms, and degree completion", "de": "Prüfungsordnungen, Anträge und Abschlussarbeiten" },
+      "url": "https://www.pags.pa.uni-muenchen.de/",
+      "facultyIds": ["09", "10", "11", "12", "13", "15"]
+    },
+    {
+      "id": "unicheck-it",
+      "category": "study",
+      "title": { "en": "Uni2Work (Informatics)", "de": "Uni2Work (Informatik)" },
+      "description": { "en": "Exercise sheets, tutor groups, and exam registration for Informatics", "de": "Übungsblätter, Tutorien und Prüfungsanmeldung in der Informatik" },
+      "url": "https://uni2work.ifi.lmu.de/",
+      "facultyIds": ["16"]
+    },
+    {
+      "id": "career-service",
+      "category": "campus",
+      "title": { "en": "LMU Career Service", "de": "LMU Career Service" },
+      "description": { "en": "Job portal, internships, workshops, and CV checks", "de": "Jobbörse, Praktika, Workshops und Bewerbungschecks" },
+      "url": "https://www.s-a.uni-muenchen.de/career-service/",
+      "facultyIds": []
+    },
+    {
+      "id": "it-servicedesk",
+      "category": "admin",
+      "title": { "en": "LMU IT-Servicedesk", "de": "LMU IT-Servicedesk" },
+      "description": { "en": "Eduroam setup, VPN, printing, and campus IT support", "de": "Eduroam-Einrichtung, VPN, Drucken und IT-Hilfe" },
+      "url": "https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/informations-und-kommunikationstechnik-dezernat-vi/it-servicedesk/",
+      "facultyIds": []
+    },
+    {
+      "id": "stuve",
+      "category": "campus",
+      "title": { "en": "Student Representation (StuVe)", "de": "Studierendenvertretung (StuVe)" },
+      "description": { "en": "Student parliament, legal counseling, and campus events", "de": "Studierendenparlament, Beratung und Hochschulpolitik" },
+      "url": "https://www.stuve.uni-muenchen.de/",
+      "facultyIds": []
+    },
+    {
+      "id": "studentenwerk",
+      "category": "admin",
+      "title": { "en": "Studierendenwerk München", "de": "Studierendenwerk München Oberbayern" },
+      "description": { "en": "BAföG, student housing, counseling, and MensaCard", "de": "BAföG, Wohnheime, Beratung und MensaCard" },
+      "url": "https://www.studierendenwerk-muenchen-oberbayern.de/",
+      "facultyIds": []
+    },
+    {
+      "id": "lrz-sync-share",
+      "category": "study",
+      "title": { "en": "LRZ Sync+Share", "de": "LRZ Sync+Share" },
+      "description": { "en": "50 GB German academic cloud storage for students", "de": "50 GB Hochschul-Cloudspeicher des LRZ für Studierende" },
+      "url": "https://syncandshare.lrz.de/",
+      "facultyIds": []
+    }
+  ]
+}

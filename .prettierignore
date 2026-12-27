@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-server/
+packages/*/dist/
+packages/*/dist-server/
+packages/web/src/styles/amsy.css
+packages/web/src/styles/legal.css
+packages/web/src/locales/
+packages/server/src/data/
+coverage/
+playwright-report/
+test-results/
+package-lock.json
+AGENTS.md

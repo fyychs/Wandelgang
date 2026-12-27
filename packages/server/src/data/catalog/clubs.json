@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "clubs": [
+    {
+      "id": "stuve-lmu",
+      "name": "StuVe LMU",
+      "category": "council",
+      "description": {
+        "en": "Official student representation, departments, counseling, and campus culture at LMU.",
+        "de": "Offizielle Studierendenvertretung, Referate, Beratung und Hochschulpolitik an der LMU."
+      },
+      "url": "https://www.stuve.uni-muenchen.de/",
+      "email": "stuve@lmu.de",
+      "instagramUrl": "https://www.instagram.com/stuvelmu/",
+      "foundingYear": null,
+      "location": "Leopoldstr. 15"
+    },
+    {
+      "id": "fs-gaf",
+      "name": "GAF (Mathematik, Physik & Informatik)",
+      "category": "council",
+      "description": {
+        "en": "Joint student council for Mathematics, Physics, and Informatics — O-Phase, exam archives, and events.",
+        "de": "Gemeinsame Fachschaft für Mathematik, Physik und Informatik — O-Phase, Altklausuren und Events."
+      },
+      "url": "https://gaf.fs.lmu.de/",
+      "email": "gaf@fs.lmu.de",
+      "instagramUrl": null,
+      "foundingYear": null,
+      "location": "Theresienstr. 39"
+    },
+    {
+      "id": "fs-jura",
+      "name": "Fachschaft Jura LMU",
+      "category": "council",
+      "description": {
+        "en": "Student council of the Faculty of Law organizing mentoring, moot courts, and parties.",
+        "de": "Fachschaft der Juristischen Fakultät mit Ersti-Mentoring, Moot Courts und Veranstaltungen."
+      },
+      "url": "https://www.fsjura.org/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": null,
+      "location": "Professor-Huber-Platz 2"
+    },
+    {
+      "id": "fs-bwl",
+      "name": "Fachschaft BWL (LMU)",
+      "category": "council",
+      "description": {
+        "en": "Student council of the Munich School of Management with career talks and freshman weeks.",
+        "de": "Fachschaft der Fakultät für Betriebswirtschaft mit Praxisvorträgen und Orientierungsphase."
+      },
+      "url": "https://www.fsbwl.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": null,
+      "location": "Ludwigstr. 28"
+    },
+    {
+      "id": "fs-medizin",
+      "name": "Fachschaft Medizin München",
+      "category": "council",
+      "description": {
+        "en": "Student council for Medicine at LMU with clinic mentoring, Teddy Bear Hospital, and study guides.",
+        "de": "Fachschaft Medizin an der LMU mit Mentoring, Teddybärkrankenhaus und Studienhilfen."
+      },
+      "url": "https://www.fachschaft-medizin.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": null,
+      "location": "Pettenkoferstr. 11"
+    },
+    {
+      "id": "tum-ai",
+      "name": "TUM.ai (Munich Student AI Initiative)",
+      "category": "tech",
+      "description": {
+        "en": "Interdisciplinary Munich student AI initiative open to LMU and TUM students — makeathons and industry projects.",
+        "de": "Interdisziplinäre Münchner KI-Initiative offen für LMU- und TUM-Studierende — Makeathons und Praxisprojekte."
+      },
+      "url": "https://www.tum-ai.com/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 2020,
+      "location": "München"
+    },
+    {
+      "id": "cdtm",
+      "name": "CDTM (Center for Digital Technology and Management)",
+      "category": "entrepreneurship",
+      "description": {
+        "en": "Joint LMU & TUM honors program in technology management, innovation, and entrepreneurship.",
+        "de": "Gemeinsamer Zusatzstudiengang von LMU und TUM zu digitaler Technologie, Innovation und Gründung."
+      },
+      "url": "https://www.cdtm.com/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 1998,
+      "location": "Marsstr. 20"
+    },
+    {
+      "id": "lmu-ec",
+      "name": "LMU Innovation & Entrepreneurship Center",
+      "category": "entrepreneurship",
+      "description": {
+        "en": "Startup coaching, workshops, and founder community for LMU students and researchers.",
+        "de": "Gründungsberatung, Workshops und Community für LMU-Studierende und Forschende."
+      },
+      "url": "https://www.iec.lmu.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": null,
+      "location": "Giselastr. 10"
+    },
+    {
+      "id": "enactus-munich",
+      "name": "Enactus München",
+      "category": "entrepreneurship",
+      "description": {
+        "en": "Student social entrepreneurship projects combining business skills with social and ecological impact.",
+        "de": "Studentische Social-Entrepreneurship-Initiative für soziale und nachhaltige Projekte in München."
+      },
+      "url": "https://munich.enactus.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 2005,
+      "location": "München"
+    },
+    {
+      "id": "mtp-muenchen",
+      "name": "MTP — Marketing zwischen Theorie und Praxis",
+      "category": "entrepreneurship",
+      "description": {
+        "en": "Germany's largest student marketing initiative with workshops, agency visits, and consulting projects.",
+        "de": "Studentische Marketing-Initiative mit Praxisprojekten, Workshops und Agentureinblicken."
+      },
+      "url": "https://www.mtp.org/geschaeftsstellen/muenchen/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 1981,
+      "location": "München"
+    },
+    {
+      "id": "debattierclub-muenchen",
+      "name": "Debattierclub München",
+      "category": "debate",
+      "description": {
+        "en": "Weekly parliamentary debates, rhetoric workshops, and national tournaments open to all faculties.",
+        "de": "Wöchentliche Debatten, Rhetorik-Workshops und Turniere offen für alle Fachrichtungen."
+      },
+      "url": "https://www.debattierclub-muenchen.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 2001,
+      "location": "LMU Hauptgebäude"
+    },
+    {
+      "id": "munich-mun",
+      "name": "MUNAM (Model United Nations Association Munich)",
+      "category": "debate",
+      "description": {
+        "en": "LMU diplomacy and international politics society hosting IsarMUN and sending delegations to New York.",
+        "de": "LMU-Initiative für Diplomatie und internationale Politik mit eigener Konferenz IsarMUN und Delegationen."
+      },
+      "url": "https://www.munam.org/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 1996,
+      "location": "LMU München"
+    },
+    {
+      "id": "elsa-muenchen",
+      "name": "ELSA München",
+      "category": "debate",
+      "description": {
+        "en": "European Law Students' Association chapter offering moot courts, academic trips, and legal lectures.",
+        "de": "Europäische Jurastudierenden-Vereinigung mit Moot Courts, Exkursionen und Fachvorträgen."
+      },
+      "url": "https://www.elsa-muenchen.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 1989,
+      "location": "Professor-Huber-Platz 2"
+    },
+    {
+      "id": "u-kino-lmu",
+      "name": "U-Kino (Studentisches Kino an der LMU)",
+      "category": "culture",
+      "description": {
+        "en": "Student-run campus cinema screening curated classics and indie films in original version at the Main Building.",
+        "de": "Studentisches Unikino mit kuratierten Klassikern und Arthouse-Filmen in Originalfassung im Hauptgebäude."
+      },
+      "url": "https://u-kino.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": null,
+      "location": "Geschwister-Scholl-Platz 1"
+    },
+    {
+      "id": "m945-radio",
+      "name": "M94.5 (Aus- und Fortbildungsradio)",
+      "category": "culture",
+      "description": {
+        "en": "Munich's student-shaped campus radio, podcast, and multimedia journalism editorial room.",
+        "de": "Münchner Campus-Radio, Podcast- und Online-Redaktion für Studierende mit Journalismus-Interesse."
+      },
+      "url": "https://www.m945.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 1996,
+      "location": "München"
+    },
+    {
+      "id": "uniorchester-muenchen",
+      "name": "Münchner Universitätsorchester",
+      "category": "music",
+      "description": {
+        "en": "Symphony orchestra of LMU students performing semester concerts in the Große Aula.",
+        "de": "Sinfonieorchester von LMU-Studierenden mit Semesterkonzerten in der Großen Aula."
+      },
+      "url": "https://www.uniorchester-muenchen.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 1993,
+      "location": "Geschwister-Scholl-Platz 1"
+    },
+    {
+      "id": "unichor-muenchen",
+      "name": "Universitätschor München",
+      "category": "music",
+      "description": {
+        "en": "Large student choir at LMU rehearsing classical and modern choral works each semester.",
+        "de": "Großer Studierendenchor an der LMU mit regelmäßigen Konzerten in München."
+      },
+      "url": "https://www.unichor.uni-muenchen.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": null,
+      "location": "LMU Hauptgebäude"
+    },
+    {
+      "id": "green-office-lmu",
+      "name": "Green Office LMU",
+      "category": "sustainability",
+      "description": {
+        "en": "Student-driven sustainability hub coordinating campus climate projects, swaps, and lecture series.",
+        "de": "Studentische Nachhaltigkeitsplattform für Campus-Projekte, Ringvorlesungen und Klimaschutz an der LMU."
+      },
+      "url": "https://www.greenoffice.uni-muenchen.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": 2021,
+      "location": "LMU München"
+    },
+    {
+      "id": "amnesty-lmu",
+      "name": "Amnesty International Hochschulgruppe München",
+      "category": "sustainability",
+      "description": {
+        "en": "Student human-rights group hosting talks, letter marathons, and campus awareness campaigns.",
+        "de": "Studentische Menschenrechtsgruppe mit Vorträgen, Briefmarathons und Campus-Aktionen."
+      },
+      "url": "https://www.amnesty-muenchen.de/",
+      "email": null,
+      "instagramUrl": null,
+      "foundingYear": null,
+      "location": "München"
+    }
+  ]
+}
